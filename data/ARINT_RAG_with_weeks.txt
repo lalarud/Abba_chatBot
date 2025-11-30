@@ -1,0 +1,4548 @@
+===== WEEK 1 =====
+
+===== BEGIN ARINT01.pdf =====
+
+--- SLIDE 1 ---
+15September 2025Autumn Semester 2025
+Zofia BaranczukIntroduction to artificial
+intelligence
+1
+
+--- SLIDE 2 ---
+What story does your data tell you ?
+2
+Source: https://towardsdatascience.com/visualization -of-air-traffic -during -covid -19-pandemic -c5941b049401
+
+--- SLIDE 3 ---
+3Week 1 Introduction toAI
+Week 2 Supervised Learning I: Linear Regression
+Week 3 Supervised Learning II: Classification & Logistic Regression
+Week 4 Unsupervised Learning
+Week 5 Neural Networks
+Week 6 Natural Language Processing
+Week 7 Computer Vision
+Week 8 Advanced Machine Learning (RL, Generative)
+Week 9 Search and Optimization
+Week 10 Reasoning Under Uncertainty
+Week 11 Autonomous Systems
+Week 12 Innovation Project Presentations
+Week 13 Revision & Portfolios
+Week 14 Final Exam
+
+--- SLIDE 4 ---
+4
+
+--- SLIDE 5 ---
+Introduction overview
+51. A Brief History of AI
+2. AI’sImpact on Business
+3. Module Preview
+4. Python introduction
+Source: https://betanews.com/2020/07/08/3 -approaches -for-robotics/
+
+--- SLIDE 6 ---
+A brief history ofAI
+6
+
+--- SLIDE 7 ---
+The Quest to Imitate the Brain
+7
+
+--- SLIDE 8 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chTheOrigins ofAI
+1940’s and1950’s
+50’s
+60’s1942 Isaac Asimov writes 3Rules of
+Robotics (inascience fiction context)
+1945 University ofPennsylvania
+Worlds firstProgrammable computer
+ENIAC “TheGiant Brain”
+20kMultiplications perminute
+1950 AlanTuring: “TheTuring Test”
+Canmachine mimic human responses?
+(Later: Universal Turing machine)
+1952 Samuel creates program thatplays
+Checkers athighamateur level
+1956 TheDartmouth Conference
+Official Birth ofAIasResearch Field
+Behaviourism &Cognitive Psychology
+“Human Brain asaMachine”: The
+Golden Years
+https://medium.com/rla -academy/dartmouth -workshop -the-birthplace -of-ai-34c533afe992“Thestudy [ofAI]istoproceed onthebasis of
+conjecture thatevery aspect oflearning oranyother
+feature ofintelligence canbesoprecisely described
+thatamachine canbemade tosimulate it”
+
+--- SLIDE 9 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 6TheOrigins ofAI
+TheGolden Years
+1956 Newell &Simon “Logic Theorist”: 38
+Proofs from Pinicipia Mathematica
+(Russel &Whitehead 1910)
+1963 (D)ARPA gives MIT$2.2M forstudy in
+“machine aided cognition”
+1964 World fairinNewYork
+IBMHandwriting Recognition Demo
+Write Date→Retrieve Headlines
+Also: translate English Russian texts
+1967 Marvin Minsky: “Within ageneration,
+theproblem ofcreating AIwill
+substantially besolved”
+1970 Terry Winnograd: SHRLDU atMIT
+Natural language processing for
+describing movements ofblocks ina
+Microworld
+http://hci.stanford.edu/~winograd/shrdlu/
+
+--- SLIDE 10 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 7TheOrigins ofAI
+TheFirstAIWinter
+Moravec Paradox :
+”Itiscomparatively easytomake computers exhibit adult
+level performance onintelligence tests orplaying
+checkers, anddifficult orimpossible togivethem theskills
+ofaone-year-oldwhen itcomes toperception and
+mobility”70-73
+74-801970 Marvin Minsky: "In3-8years wewill
+have amachine withthegeneral
+intelligence ofanaverage human”
+AImainly based onrule-based
+programming, failstodeliver onmost
+promises
+1973 U.S.andBritish Governments stop
+funding undirected AIresearch
+Thefirst“AIWinter ”.Funding dries up.
+https://thenewstack.io/remembering -shakey -first-intelligent -robot/Shakey, theFirst“Intelligent” Robot
+TheStanford Research Institute 1966-1972
+
+--- SLIDE 11 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 8TheOrigins ofAI
+TheSecond Wave
+1970’s
+1980’sResearch onExpert Systems which
+augments reasoning withKnowledge
+First large-scale AIcommercialisation,
+using knowledge -based architectures.
+Twothirds ofFortune 500Companies
+deploy thetechnology indaily
+business.
+1985 >$1B Spent onAIResearch &
+Development by>150 Companies
+1988 Judea Pearl publishes “Probabilistic
+Reasoning inIntelligent Systems”.
+Introduces Bayesian Networks to
+allow reasoning withuncertain
+knowledge andlearning from
+experience
+Expert Systems: Success Criteria
+“Expert Systems: AShort Introduction”, JayLiebowitz, 1995, Engineering Fracture Mechanics
+
+--- SLIDE 12 ---
+Hochschule Luzern
+Computer Science &
+Information Technology
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 9TheOrigins ofAI
+TheSecond AIWinter
+https:// www.actuaries.digital/2018/09/05/history -of-ai-winters/
+“Early Expert Sytems, Where aretheyNow?” T.G.Gill,MISQuarterly, 1995Steven Pinker
+“Themain lesson ofthefirst35years of
+AIresearch isthatthehardproblems are
+easyandtheeasyproblems arehard”“AIWinters ”
+1987 Collapse ofmarket forspecialized AI
+hardware (LISP Machines)
+87-89 DARPA Funding Slashed byonethird
+89-92 Most deployed systems fallintodisuse
+
+--- SLIDE 13 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 10TheConnectionists
+Learning vsKnowledge andReasoning
+1887 Santiago Ramón yCajal atUniversity
+ofBarcelona, stains brain tissue
+samples withPotassium Dichromate &
+Silver nitrate todiscover neurons as
+thebuilding blocks ofthenervous
+system
+1943 McCulloch &Pittsmodel theneuron
+asalogic unit.Show thatnetwork of
+such neurons candoanycomputation.
+1949 Donald Hebb: Neurons thatfire
+together, wiretogether. Update Rule
+forlearning
+1958 Frank Rosenblatt takes theideas into
+computer research :ThePerceptron ,
+asingle layer neural network
+https:// www.brainfacts.org/brain -anatomy -and-function/cells -and-circuits/2018/santiago -ramon -y-cajal-the-first-modern -neuroscientist
+https://vitalflux.com/java -implementation -for-rosenblatt -perceptron/Cajal’s sketch
+ofaNeuron
+Rosenblatt’s Perceptron
+
+--- SLIDE 14 ---
+Slide 11TheConnectionists
+Neural Networks: TheDifficult Years
+Theperceptron isasupervised binary linear classifier .
+Canyouseparate twogroups using astraight line?
+1970’s
+1980s1969 Minsky &Papert claim much scientific
+writing onPerceptrons is“without
+scientific value”.
+Rosenblatt dies. Rule-based
+programming dominates. Funding
+crashes. FirstAI-Winter.
+1982 Introduction ofHopfield networks :
+fullyconnected network ofMcCulloch
+Pittneurons .
+Neural networks show promise and
+become popular. By‘91there are
+>10k NNresearchers intheU.S.
+1987 Yann LeCun: Ph.D thesis proposes
+modern form ofback -propagation
+learning algorithm forneural networks
+1993 TheSecond AIWinter!
+Neural networks withhidden layers can
+implement non-linear classification
+
+--- SLIDE 15 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 12TheConnectionists
+Deep Learning andtheAI-Boom
+https://awards.acm.org/about/2018 -turing
+“Artificial Intelligence inthe21stCentury”, Kong etal.,IEEEAcess, 2018Yoshua Benigo
+KeyContribution:
+Generative
+Adversarial
+NetworksGeoffry Hinton
+KeyContribution:
+Backpropagation
+allows NNsdiscover
+their owninternal
+representations of
+dataYann LeCun
+KeyContribution:
+Convolutional
+Neural Networks2005 Geoffry Hinton exposes internal
+function ofmulti-layered Neural
+networks withmany hidden units
+2010 Affordable GPUs (Graphics Cards)
+highly suited toNeural Network math
+2012 Google incorporates deep learning
+speech recognition intoAndroid
+2015 Machines outperform humans atimage
+recognition. Facebook launches
+DeepFace (9layers, 120M params)
+2016 AlphaGo from Google DeepMind beats
+world champion LeeSodol atGo
+2020 Open-AIreleases GPT-3natural
+language processor. Itsneural nethas
+175Billion parameters
+
+--- SLIDE 16 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 13AIGoes Mainstream
+Plenty ofhype butalsodelivering onperformance
+Thepromise ofAIisthatitcould serve
+asanextension ofourminds and
+become ameta-solution.
+Myhope istobuild smarter tools that
+expand humans’ capacity toidentify
+therootcauses andpotential solutions to
+corescientific problems.
+https://worldin.economist.com/article/17385/edition2020demis -hassabis -ais-potentia l
+“Anything humans
+candoinlessthana
+second wecan
+probably dowithAI”
+Andrew Ng,
+Stanford Professor,
+founder ofGoogle
+Brain, co-founder
+ofCoursera
+"Our focus istounderstand allhumans attheir most natural andoffer
+conversational automated interfaces ,bots, thatcaninteract with
+them.”
+—Jasmine Anteunis, co-founder ofSAPConversational AI
+
+--- SLIDE 17 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 14AIGoes Mainstream
+#AIStart -upacquisitions byBig-Tech*
+Jan2010–Jan2019
+3725
+21
+16
+19
+*N.Soni, E.KSharma, N.Singh andA.Kapoor, ,“Impact ofArtificial Intelligence onBusinesses: from Research, Innovation, Market Deployment toFuture Shifts inBusiness Models”,
+arXiv preprint 1905.02092. 2019 May3.Catalysts forAI
+■Massively growing amount ofdata
+■Availability of this data
+■Communities andcollaboration
+■Libraries andframeworks
+■Computing power
+■Ease ofdeployment
+■Market forces
+■MOOCs: Massive open online courses
+
+--- SLIDE 18 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 15AIGoes Mainstream
+Tesler’s Theorem
+Assoon asaproblem intherealm ofAIissolved, there arepeople
+thatjump uptocriticize whether itcantrulybecalled an
+‘Intelligence’ orifitsjustabunch ofmathematics andalgorithms.Arethese
+“Intelligent”?
+■Spell checker
+■Search engine
+■Alexa /Siri
+■Google Translate
+
+--- SLIDE 19 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 16Artificial Intelligence inSummary
+Ourunderstanding isamorphous andourdefinitions areinflux!
+https:// www.pwc.co.uk/economic -services/assets/macroeconomic -impact -of-ai-technical -report -feb-18.pdfArtificial Intelligence isthe
+quality weattribute to
+computer systems and
+robots capable oftasks
+normally requiring human
+intelligence .
+Inourstudy ofAIwefocus
+onthe“Intelligent Agent ”,
+which isanydevice that
+perceives itsenvironment
+andtakes actions that
+maximize itschance of
+successfully achieving its
+goals .
+
+--- SLIDE 20 ---
+Discussion
+Why do you think people in the 1950s and 60s were so confident about rapid progress in this
+field? What factors slowed things down?
+Can you spot similarities between earlier periods of big promises and today’s technology trends?
+Do you think we might see another period of disappointment or slowdown?
+20
+
+--- SLIDE 21 ---
+AI 2024
+https://hai.stanford.edu/ai -index/2025 -ai-index -report
+21
+
+--- SLIDE 22 ---
+22
+
+--- SLIDE 23 ---
+23
+
+--- SLIDE 24 ---
+24
+
+--- SLIDE 25 ---
+25
+Have a look at thelist, write down two/three models you would like totryout. Why these ?
+
+--- SLIDE 26 ---
+26
+
+--- SLIDE 27 ---
+27
+
+--- SLIDE 28 ---
+28
+
+--- SLIDE 29 ---
+29
+
+--- SLIDE 30 ---
+30
+
+--- SLIDE 31 ---
+AI in Business
+31
+
+--- SLIDE 32 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 18
+AIisdisrupting every industry
+Andwillcome toevery corner oftheglobe
+10Energy
+15Materials
+20Industrials
+25Consumer Discretionary
+30Consumer Staples
+35Health Care
+40Financials
+45Information Technology
+50Communications Services
+55Utilities
+60RealEstate
+https:// www.spglobal.com/marketintelligence/en/documents/112727 -gics-mapbook_2018_v3_letter_digitalspreads.pd f
+https://ai4d.ai/project/ai -index/Global Artificial Intelligence Readiness Index
+(Oxford Insights)
+
+--- SLIDE 33 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 19Examples from theEnergy Sector
+AIisdisrupting every industry
+https://en.reset.org/blog/germany -artificial -intelligence -making -wind-turbines -more-bird-friendly -02162020
+https:// www.constructionweekonline.in/business/11220 -abb-uses-ai-to-revolutionise -energy -management
+
+--- SLIDE 34 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 20Examples from theRaw Materials Sector
+AIisdisrupting every industry
+https://qz.com/874589/rio -tinto-is-using-self-driving -416-ton-trucks -to-haul-raw-materials -around -australia/
+https://spectrum.ieee.org/artificial -intelligence/machine -learning/this -ai-can-see-the-forest -and-the-trees
+
+--- SLIDE 35 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 21Examples from theIndustrials Sector
+AIisdisrupting every industry
+https:// www.economist.com/science -and-technology/2020/08/25/robots -that-can-walk-are-now-striding -to-market
+https:// www.spotlightmetal.com/predictive -maintenance -based -on-ai-a-891610/
+
+--- SLIDE 36 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 22Examples from Consumer Discretionary
+AIisdisrupting every industry
+https:// www.forbes.com/sites/rachelarthur/2017/12/08/louis -vuitton -becomes -latest -luxury -brand -to-launch -a-chatbot/#126f4102fe10
+https://auto.economictimes.indiatimes.com/news/auto -technology/volkswagen -to-test-autonomous -vehicles -in-chinese -city-hefei/7776 7899
+
+--- SLIDE 37 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 23
+Examples from Consumer Staples
+AIisdisrupting every industry
+https:// www.scotsman.com/lifestyle/shopping/amazon -go-why-retail-giant-launching -30-shops -uk-no-till-system -and-how-they-will-work-29338 21
+https://notco.com/
+
+--- SLIDE 38 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 24Examples from theHealth Care Sector
+AIisdisrupting every industry
+https:// www.weforum.org/agenda/2020/06/this -is-how-ai-can-help-us-fight-covid-19/
+https://healthitanalytics.com/news/artificial -intelligence -models -identify -alzheimers -cognitive -decline
+
+--- SLIDE 39 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 25Examples from theFinancial Sector
+AIisdisrupting every industry
+https://fintechnews.ch/roboadvisor_onlinewealth/wealth -management -artificial -intelligence -ubs/20476/
+https://techhq.com/2019/11/how -revoluts -sherlock -ai-saves -its-customers -from-fraud/
+
+--- SLIDE 40 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 26Examples from theITSector
+AIisdisrupting every industry
+https:// www.zdnet.com/article/ai -is-changing -everything -about -cybersecurity -for-better -and-for-worse -heres -what-you-need-to-know/
+https:// www.networkworld.com/article/3532094/ai -everywhere -iot-chips-coming -from-arm.htm l
+
+--- SLIDE 41 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 27Example from Communications Services
+AIisdisrupting every industry
+https://blog.re -work.co/how -does-netflix -use-ai-to-predict -your-next-series -binge/
+https:// www.datanami.com/2019/12/10/how -5g-will-serve -ai-and-vice-versa/
+
+--- SLIDE 42 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 28Example from theUtilities Sector
+AIisdisrupting every industry
+https:// www.afrik21.africa/en/egypt -schneider -electric -to-upgrade -power -grid-with-digital -technology/
+https://fmlink.com/articles/wint -ai-powered -leak-detection -water -conservation -system/
+
+--- SLIDE 43 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 29Examples from theReal Estate Sector
+AIisdisrupting every industry
+https:// www.architecturaldigest.com/story/artificial -intelligence -real-estate
+https:// www.forbes.com/sites/forbesrealestatecouncil/2019/08/21/how -artificial -intelligence -can-help-real-estate -investors -buy-and-sell-more-intelligently/#7c3067734796
+
+--- SLIDE 44 ---
+Dr.Donnacha Daly
+donnacha.daly@hslu.chSlide 30Summary
+AIisdisrupting every industry
+Adoption ofArtificial
+Intelligence inindustry and
+business isnow mainstream
+and growing fast
+However, thepace and
+potentia lofAIadoption is
+heterogeneous across
+industries.
+Thefinancial services
+sector andhightech/
+telecommunications
+industries areleading the
+way
+https:// www.mckinsey.com/~/media/McKinsey/Business%20Functions/McKinsey%20Analytics/Our%20Insights/Analytics%20comes%20of%20age/Analy tics-comes -of-age.ashx
+
+--- SLIDE 45 ---
+Module preview
+45
+
+--- SLIDE 46 ---
+Background Knowledge
+https://forms.gle/AariZrrXFA2SHv1E7
+46
+
+--- SLIDE 47 ---
+Linear Regression
+47
+
+--- SLIDE 48 ---
+Classification and Logistic Regression
+48
+
+--- SLIDE 49 ---
+Unsupervised Learning
+49
+
+--- SLIDE 50 ---
+Neural Networks
+50
+
+--- SLIDE 51 ---
+Natural Language Processing
+51
+
+--- SLIDE 52 ---
+Computer Vision
+52
+
+--- SLIDE 53 ---
+Advanced Machine Learning
+53
+
+--- SLIDE 54 ---
+Search and Optimization
+54https:// www.wikiwand.com/en/Backtracking https://urbandemographics.blogspot.com/2014/09/solving -traveling -
+salesman -problem -with.htm l
+
+--- SLIDE 55 ---
+Reasoning Under Uncertainty
+55
+
+--- SLIDE 56 ---
+Autonomous Systems
+56
+
+--- SLIDE 57 ---
+What story does your data tell you ?
+57
+https://www.gapminder.org/tools/#$chart -type=bubbles&url=v1
+
+--- SLIDE 58 ---
+Python introduction
+58
+
+--- SLIDE 59 ---
+Installation
+Youcanuseanytools forworking in Pytho n.
+Ifyou start using python and want touseVS Code :
+Follow thesteps on:
+https ://code.visualstudio.com/docs/python/python -tutorial#_ install -a-python -interpreter
+Forinstalling packages :
+pip install scikit -learn          in the terminal
+Or
+%pip install scikit learn in the notebook
+ARINT_PY .zip  on ILIAS
+59
+
+--- SLIDE 60 ---
+Questions?
+60
+
+--- SLIDE 61 ---
+Thank you!
+Please  contact  me if you have questions:
+zofia.baranczuk@hslu.ch
+61
+
+===== END ARINT01.pdf =====
+
+
+===== WEEK 2 =====
+
+===== BEGIN ARINT02.pdf =====
+
+--- SLIDE 1 ---
+15September 2025Autumn Semester 2025
+Zofia BaranczukIntroduction to artificial
+intelligence
+1Zoom + recording
+
+--- SLIDE 2 ---
+Supervised Learning I: Linear Regression
+2
+
+--- SLIDE 3 ---
+Learning goals
+Explain the least squares criterion
+Explain the statistical model of the linear regression
+Multiple regression in Python , including :
+◦Checking the assumptions
+◦Interpretations of the output
+◦Multicollinearity
+◦Influential points
+◦Interactions between variables
+◦Categorical variables (factors )
+Model validation and selection , information criterion (basic theory and P ython)
+Nonlinear regression - examples
+3
+
+--- SLIDE 4 ---
+Simple (as opposed to multiple) Linear Regression
+4
+
+--- SLIDE 5 ---
+Example 1
+Let’s consider tips in a restuarant.
+Meal no. Tip
+#1 12$
+#2 8$
+#3 13$
+#4 10$
+#5 4$
+#6 7$
+5
+
+--- SLIDE 6 ---
+Example 1
+Observed value
+residual
+Fitted value
+6
+
+--- SLIDE 7 ---
+Sum of squares
+The main idea (at the computational level) of regression is to create a linear model , which
+minimize the sum of squared errors.
+In our example, the sum of squred errors is:
+9 +1 + 16 + 1 + 25 + 4 = 56
+7
+
+--- SLIDE 8 ---
+Example 2
+Meal
+no.Tip Meal
+price
+#1 12$ 150$
+#2 8$ 60$
+#3 13$ 130$
+#4 10$ 90$
+#5 4$ 36$
+#6 7$ 83$
+Residuals: -1.2268132 1.2759764 1.2182511 1.1083798 -0.9899464 -1.3858476
+Sum of squares: 8.75
+Observed value
+residualFitted
+value
+8
+
+--- SLIDE 9 ---
+Questions
+9
+
+--- SLIDE 10 ---
+Simple linear regression: theory
+10
+
+--- SLIDE 11 ---
+Simple linear regression, formulation
+11
+
+--- SLIDE 12 ---
+Simple linear regression, statistical
+model
+What are the
+predicted values for
+given values of 𝑋?
+How to find the
+regression line?
+12
+
+--- SLIDE 13 ---
+Least squares method
+13
+
+--- SLIDE 14 ---
+Least squares method  (*)
+https://are.berkeley.edu/courses/EEP118/current/derive_ols.pdfFind such ෢𝛽0,෢𝛽1 that σ𝑖=1𝑛𝑦𝑖−෢𝛽0−෢𝛽1𝑥𝑖2 is minimized
+Solved by setting partial derivatives equal to 0.
+https://are.berkeley.edu/courses/EEP 118/current/derive_ols.pdf
+14
+
+--- SLIDE 15 ---
+xLeast squares method, results
+The estimated regression line 𝑦=෢𝛽0+෢𝛽1𝑥
+The predicted values   ෝ𝑦𝑖=෢𝛽0+෢𝛽1𝑥𝑖
+The residuals  𝑦𝑖−ෝ𝑦𝑖=𝑦𝑖−෢𝛽0−෢𝛽1𝑥𝑖
+
+15
+
+--- SLIDE 16 ---
+Estimate of the variance σ2 of the errors 𝜀𝑖
+The variance estimate is often called mean
+squared error ;
+its root  - residual standard error .
+Why divided by (n -2)? How many parameters do we have in the model?
+16
+
+--- SLIDE 17 ---
+Questions
+17
+
+--- SLIDE 18 ---
+Assumptions
+18
+
+--- SLIDE 19 ---
+19
+
+--- SLIDE 20 ---
+20
+
+--- SLIDE 21 ---
+21
+
+--- SLIDE 22 ---
+Diagnostic plots: residuals versus fitted
+22
+
+--- SLIDE 23 ---
+Diagnostic plots: Q -Q plot
+23
+
+--- SLIDE 24 ---
+Diagnostic plots: standardized residuals
+24
+
+--- SLIDE 25 ---
+Diagnostic plots: Cook ’s distance
+http://omaymas.github.io/InfluenceAnalysis
+/25
+
+--- SLIDE 26 ---
+Anscombe’s model 1
+26
+
+--- SLIDE 27 ---
+Anscombe ’s model 2
+27
+
+--- SLIDE 28 ---
+Anscombe’s model 3
+28
+
+--- SLIDE 29 ---
+Anscombe ’s model 4
+29
+
+--- SLIDE 30 ---
+Diagnostic plots
+30
+
+--- SLIDE 31 ---
+● a scatter plot of residuals on the yaxis and fitted values (estimated responses) on the xaxis.
+● used to detect non -linearity . If you find equally spread residuals around a horizontal line without
+distinct patterns, that is a good indication you don ’t have non -linear relationships.
+31
+
+--- SLIDE 32 ---
+● A plot of thetheoretical quantiles  of the normal distribution versus the observed sample quantiles of
+the residuals should be approximately linear.
+● If a normal probability plot of the residuals is approximately linear, we proceed assuming that the
+error terms are normally distributed.
+32
+
+--- SLIDE 33 ---
+● To check the assumption of equal variance (homoscedasticity).
+● It’s good if you see a horizontal line with equally (randomly) spread points.
+33
+
+--- SLIDE 34 ---
+● This plot helps us to find influential cases.
+● Cook's distance measures the effect of deleting a given observation.
+optional:
+34
+
+--- SLIDE 35 ---
+Prediction
+35
+
+--- SLIDE 36 ---
+Prediction
+36
+
+--- SLIDE 37 ---
+37Confidence interval gives a range for 𝐸[𝑦∣𝑥]. (For perfect betas it would be a regression line .)
+Prediction interval gives a range for 𝑦itself. (Even for perfect betas we need to consider a true error term.)
+
+--- SLIDE 38 ---
+Python 1
+02_01lin_reg
+Python libraries for lm:
+scikit -learn : fast fit/predict, good for ML pipelines, CV, regularization.
+statsmodels : inference: p -values, CIs, rich summaries .
+You have  AI in the name  of the module,  hence  we will use scikit -learn.
+From ILIAS, copy . ipynb  files to notebooks, professors.csv to data in your python folder.
+38
+
+--- SLIDE 39 ---
+Multiple linear regression
+39
+
+--- SLIDE 40 ---
+Multiple linear regression
+Grade Years of
+experien
+ceSalary in
+1000$
+4.5 3 85
+5.2 5 120
+5 4 115
+4.1 10 105
+5.5 9 135
+We have the data
+about the mean
+grade  from a
+University, years of
+experience and
+salary .
+We would like to
+build a model, that
+will predict salary
+using the
+information about
+the mean grade and
+experience.
+40
+
+--- SLIDE 41 ---
+F-statistic, Adjusted 𝑅2
+41
+
+--- SLIDE 42 ---
+𝑅2
+𝑆𝑆𝑇 =σ𝑦𝑖−ത𝑦2=9 +1 + 16 + 1 + 25 + 4 = 56          𝑆𝑆𝐸 =σ𝑦𝑖−ෝ𝑦𝑖2=8.75
+𝑆𝑆𝑀 =σෝ𝑦𝑖−ത𝑦2
+𝑆𝑆𝑇 =𝑆𝑆𝑀 +𝑆𝑆𝐸
+𝑇,𝑀,𝐸 indicate ‘total’, ’model’ and ’error’. (alternative notations exist)
+42
+
+--- SLIDE 43 ---
+Multiple R -squared
+Multiple R -squared it is the percentage of the response variable variation that is
+explained by a linear model.
+Q: How can multiple R -squared change, if we add a predictor to the model? Can it
+increase/decrease/stay the same?
+43
+
+--- SLIDE 44 ---
+Multiple R -squared vs. Adjusted R -squared
+𝑅2 increases with every predictor added to a model. It can appear to be a better fit with
+more terms you add to the model. This can be completely misleading . Adjusted 𝑹𝟐
+penalizes  for adding more predictors .
+44
+
+--- SLIDE 45 ---
+New considerations: overfitting
+Adding more independent variables to a multiple regression does not mean, that the regression
+will be „better ”. A risk of overfitting.
+Adding more variables will explain more of the variation in the dependent variable, but it can do
+so under false pretenses.
+The idea: to pick the best variables for the model
+45
+
+--- SLIDE 46 ---
+Example
+46
+
+--- SLIDE 47 ---
+Data: Salaries for Professors in U.S.
+47
+
+--- SLIDE 48 ---
+Python linear regression coefficients
+48
+
+--- SLIDE 49 ---
+Categorical variables in the linear
+regression
+Coding (dummy variables)
+𝑠𝑎𝑙𝑎𝑟𝑦 =𝛽0+𝛽1𝑖𝑠𝐴𝑠𝑠𝑜𝑐𝑃𝑟𝑜𝑓 +𝛽2𝑖𝑠𝑃𝑟𝑜𝑓 +𝛽3𝑖𝑠𝐷𝑖𝑠𝑐𝑖𝑝𝑙𝑖𝑛𝑒𝐵 +
+ +𝛽4𝑦𝑟𝑠.𝑠𝑖𝑛𝑐𝑒 .𝑝ℎ𝑑+𝛽5𝑦𝑟𝑠.𝑠𝑒𝑟𝑣𝑖𝑐𝑒 +𝛽6𝑖𝑠𝑀𝑎𝑙𝑒 + 𝜖
+Q1: What is the expected salary for a female AsistProf , 0 years of service,
+0 years after PhD, disciplineA ?
+Q2: What is the expected salary for a female Prof in discipline B, 10 years after PhD, 15 years of
+service?
+Q3: What do you think about yrs.since.phd  and yrs.service ?
+49
+
+--- SLIDE 50 ---
+Categorical variables in the linear regression
+𝑠𝑎𝑙𝑎𝑟𝑦 =𝛽0+𝛽1𝑖𝑠𝐴𝑠𝑠𝑜𝑐𝑃𝑟𝑜𝑓 +𝛽2𝑖𝑠𝑃𝑟𝑜𝑓 +𝛽3𝑖𝑠𝐷𝑖𝑠𝑐𝑖𝑝𝑙𝑖𝑛𝑒𝐵 +
++𝛽4𝑦𝑟𝑠.𝑠𝑖𝑛𝑐𝑒 .𝑝ℎ𝑑+𝛽5𝑦𝑟𝑠.𝑠𝑒𝑟𝑣𝑖𝑐𝑒 +𝛽6𝑖𝑠𝑀𝑎𝑙𝑒 + 𝜖
+Q1: What is the expected salary for a female AsistProf , 0 years of service,
+ 0 years after PhD, disciplineA ?
+63495 .6
+Q2: What is the expected salary for a female Prof in discipline B, 10 years after PhD, 15 years of service?
+63495 .6+ 46437 + 13830 .3+ 10*710 + 15*(-745.3)
+Q3: What do you think about yrs.since.phd  and yrs.service ?
+We may expect correlation between the years since phd and years of service. It is surprising, that the
+number of years of service has a negative influence on the salary.
+50
+
+--- SLIDE 51 ---
+Python 02_02salary
+51
+
+--- SLIDE 52 ---
+pd.get_dummies (df, drop_first =True)
+52
+
+--- SLIDE 53 ---
+Multicollinearity
+"multicollinearity" refers to predictors that are correlated with other predictors.
+Warning signs:
+●A regression coefficient is not significant even though the variable should be
+highly correlated with Y .
+●When you add or delete an X variable, the regression coefficients change
+dramatically.
+●You see a negative regression coefficient when your response should increase
+along with X.
+●You see a positive regression coefficient when the response should decrease
+as X increases.
+●Your X variables have high pairwise correlations.
+53
+
+--- SLIDE 54 ---
+Influential points
+An influential point is an outlier that greatly affects the regression line. One way to test the
+influence of an outlier is to compute the regression equation with and without the outlier.
+Or predicted values with and without the outlier.
+We check influential points in diagnostic plots.
+http://omaymas.github.io/InfluenceAnalysis/
+54
+
+--- SLIDE 55 ---
+Interactions
+How can we recognize existing interactions between variables?
+Assume, that each group has the same size.
+What would be the influence of gender and pill on hapiness level?
+55
+
+--- SLIDE 56 ---
+Task forMonda y
+The California Housing dataset describes  Census block groups in California, with eight numeric
+predictors and a target: median house value (in $100k units). Features include median income, house
+age, average rooms/bedrooms per household, population, average occupancy, and
+latitude/ longitude.
+California Housing
+Load the data using:
+from sklearn.datasets  import fetch_california_housing
+X, y = fetch_california_housing (return_X_y =True, as_frame =True)
+Visualize the data.
+Fit the linear regression and show the coefficients.
+Check assumptions of the model.
+Predict  for 3 hypothetical rows.
+56
+
+--- SLIDE 57 ---
+Nonlinaer regression examples
+57
+
+--- SLIDE 58 ---
+Nonlinear regression: examples
+58
+
+--- SLIDE 59 ---
+Nonlinear regression: examples
+59
+
+--- SLIDE 60 ---
+How tochoose a good model ?
+What isquality ofamodel ?
+60
+
+--- SLIDE 61 ---
+Thank you.
+61
+
+===== END ARINT02.pdf =====
+
+
+===== WEEK 3 =====
+
+===== BEGIN ARINT03.pdf =====
+
+--- SLIDE 1 ---
+15September 2025Autumn Semester 2025
+Zofia BaranczukIntroduction to artificial
+intelligence
+1Zoom + recording
+
+--- SLIDE 2 ---
+Cont.Week02 ;
+Classification and logistic regression
+2
+
+--- SLIDE 3 ---
+3
+
+--- SLIDE 4 ---
+AI vsML
+Artificial Intelligence (AI)
+The broad field: making machines act “intelligently”
+Includes reasoning, planning, learning, language, vision, robotics
+Machine Learning (ML)  is a subfield of AI: systems that learn from data instead of explicit rules
+4
+
+--- SLIDE 5 ---
+Examples ofAIthat isnotML
+Rule -based Systems (Expert Systems)
+Planning & Search
+Robotics without Learning ( example : Industrial robotic arms that follow programmed
+trajectories .)
+Logic -based Reasoning (e.g. pre-Deep Blue chess engine s)
+5
+
+--- SLIDE 6 ---
+What is ML ?
+Core idea: algorithms improve with experience & data
+Learns patterns → makes predictions or decisions
+Main families inside ML:
+◦Supervised learning
+◦Unsupervised learning
+◦Reinforcement learning
+◦Deep learning
+6
+
+--- SLIDE 7 ---
+Adjusted Learning goals , linear
+regression
+Explain the least squares criterion
+Explain the statistical model of the linear regression
+Multiple regression (in Python ), including:
+◦Checking the assumptions
+◦Interpretations of the output
+◦Multicollinearity (e.g. years of service, years since PhD – similar variables, hence model unstable with
+surprising coefficients)
+◦Influential points
+◦Interactions between variables
+◦Categorical variables (factors)
+Model validation and selection , information criterion (basic theory and Python)
+Nonlinear regression - examples Model validation and selection  in week  4 (instead of Search and
+Optimization or Reasoning under uncertainty).
+7
+
+--- SLIDE 8 ---
+Week03: Classification and logistic
+regression
+8
+
+--- SLIDE 9 ---
+Learning goals
+●Understand the basic setup of a classification problem
+●Explain and apply in Python  classification trees ; interpret the outcome
+________________________________________________________ _
+●Describe (and apply in Python)  bagging , boosting  and random forest
+________________________________________________________ _
+●Explain how to use logistic regression to datasets with a binary response
+variable, interpret the output. (Apply logistic regression using Python).
+●Explain  how  logistic  regression  can be used  for classification
+●Python:  variables, lists, dicts , loops , NumPy shapes ,9
+
+--- SLIDE 10 ---
+1. Motivation
+10
+
+--- SLIDE 11 ---
+Classification
+Classification is the process of classifying the data with the help of class labels .
+◦Classification: supervised learning.
+Training sample is provided in classification  method s.
+11
+
+--- SLIDE 12 ---
+Applications of classification
+12
+
+--- SLIDE 13 ---
+Applications of classification
+classification of spam email vs. non spam email
+image recognition
+biometric identification
+optical character recognition
+speech recognition
+medical diagnoses
+13
+
+--- SLIDE 14 ---
+2. Classification Trees
+14
+
+--- SLIDE 15 ---
+Classification Tree
+Goal:  At each consecutive step  the algorithm separates a subset of all
+individuals into two groups, augmenting the purity  within each group.
+Idea : in each dimention /for each variable you can choose a threshold
+and do the cut-offon this threshold.
+Q: How would you split the data below in the first, second step ?
+Data: Penguin dataset
+15
+
+--- SLIDE 16 ---
+Classification trees
+16
+
+--- SLIDE 17 ---
+Classification trees
+17
+
+--- SLIDE 18 ---
+Classification trees
+18
+
+--- SLIDE 19 ---
+Confusion matrix
+19
+['Adelie'
+'Chinstrap
+'
+'Gentoo']
+[[75 1 0]
+[ 3 31 0]
+[ 1 0 60]]
+
+--- SLIDE 20 ---
+Confusion matrix
+Accuracy   𝑇𝑃+𝑇𝑁
+𝑇𝑃+𝑇𝑁+𝐹𝑃+𝐹𝑁
+Precision   𝑇𝑃
+𝑇𝑃+𝐹𝑃
+Sensitivity 𝑇𝑃
+𝑇𝑃+𝐹𝑁
+20•TP (True Positive) : Correctly
+classified positive instances.
+•TN (True Negative) : Correctly
+classified negative instances.
+•FP (False Positive) : Incorrectly
+classified negative instances
+(classified as positive).
+•FN (False Negative) : Incorrectly
+classified positive instances
+(classified as negative).
+
+--- SLIDE 21 ---
+Confusion matrix
+1. For3+ categories : Precision, sensitivity (recall )iscomputed per class .
+2. Can you think ofa model , where accuracy is> 99%, but themodel isnot useful ?
+3. In cancer screening, is it worse to miss a patient with cancer (low recall) or to incorrectly flag a
+healthy person as sick (low precision)? Why?
+21
+
+--- SLIDE 22 ---
+Classification trees
+●Break  down the multivariate data into successive univariate
+rules that best separate the data
+●PRO: very easy to understand, explain, visualize
+●CONTRA: non -robust . How could we deal with that?
+22
+
+--- SLIDE 23 ---
+Questions
+23
+
+--- SLIDE 24 ---
+Python
+24
+
+--- SLIDE 25 ---
+3. Classification Tree Ensembles
+(Bagging, Random Forest, Boosting)
+25
+
+--- SLIDE 26 ---
+Bagging = bootstrap aggregation
+●Take many training sets from the populations (created by
+bootstraping)
+●Build a separate prediction model using each training set
+●Average the resulting prediction
+Q1: What would weget in the penguin example from bagging? How
+could we visualize bagging?
+Q2: The trees create din bagging may be very similar to each other. Why
+could that be a problem, how to deal with it ?
+26
+
+--- SLIDE 27 ---
+Bagging
+The color
+corresponds to the
+probability of
+belonging to the
+considered species,
+based on all
+considered trees.
+27
+
+--- SLIDE 28 ---
+Random forest
+●similar to bagging
+●random forest „ decorrelates ” the trees :
+●a random subset of the predictors (“features”) is chosen before
+fitting each new tree or split
+●E.g. for each tree we choose approximately #predictors
+●at each split in the tree, the algorithm is not even allowed to
+consider a majority of  the available predictors
+28
+
+--- SLIDE 29 ---
+Boosting
+●construct a strong classifier from many weak classifiers
+https://quantdare.com/what -is-the-difference -between -bagging -and-boosting/29
+
+--- SLIDE 30 ---
+Boosting vs. bagging
+https://quantdare.com/what -is-the-difference -between -bagging -and-boosting/Boosting: each classifier is trained on data, taking into account  the
+previous classifiers’ success. After each training step, the weights of
+data points are redistributed. Misclassified data increases its
+weights to emphasise  the most difficult cases. In this way, subsequent
+learners will focus on them during their training
+30
+
+--- SLIDE 31 ---
+Boosting vs. bagging
+https://quantdare.com/what -is-the-difference -between -bagging -and-boosting/
+ 31
+
+--- SLIDE 32 ---
+Questions
+32
+
+--- SLIDE 33 ---
+4. Logistic regression
+33
+
+--- SLIDE 34 ---
+Space shuttle “Challenger”
+At launch time of this last Challenger mission the ambient
+temperature was 31 ℉.
+34
+
+--- SLIDE 35 ---
+Space shuttle “Challenger”
+Goal: modelling probabilities
+35
+
+--- SLIDE 36 ---
+Logistic
+function
+The logistic function:
+logit 𝑥=log𝑥
+1−𝑥
+maps the range 0,1 to (−∞,∞)
+Its inverse function maps (−∞,∞) to 0,1
+
+logit−1𝑥=𝑒𝑥
+1+𝑒𝑥36
+
+--- SLIDE 37 ---
+Logistic regression
+Used to model probabilities
+𝑝=𝑒𝛽0+𝛽1𝑥
+1+𝑒𝛽0+𝛽1𝑥
+𝑔𝑝=logit 𝑝=log𝑝
+1−𝑝=𝛽0+𝛽1𝑥
+We will call 𝑔(.) a link function.
+  log𝑝
+1−𝑝 is log odds.37
+
+--- SLIDE 38 ---
+Logistic regression, “Challenger”
+example python
+38
+
+--- SLIDE 39 ---
+Interpretation of logistic
+regression coefficients
+In linear regression, we could say:
+If 𝑥1 increases by one, we expect 𝑦 to increase by 𝛽1.
+Here, the influence of 𝑥𝑖 on 𝑝𝑖
+depends on the location
+Instead, we often talk about log odds:
+log𝑃 𝑜𝑓 𝑑𝑒𝑓𝑒𝑐𝑡
+1−𝑃 𝑜𝑓 𝑑𝑒𝑓𝑒𝑐𝑡=log𝑃 𝑜𝑓 𝑑𝑒𝑓𝑒𝑐𝑡
+𝑃 𝑜𝑓 𝑛𝑜 𝑑𝑒𝑓𝑒𝑐𝑡=𝛽0+𝛽1𝑥𝑖
+
+--- SLIDE 40 ---
+Interpretation of logistic regression
+coefficients
+log𝑃(𝑑𝑒𝑓𝑒𝑐𝑡  |𝑥𝑖)
+1−(𝑃 𝑑𝑒𝑓𝑒𝑐𝑡 |𝑥𝑖)=log𝑃(𝑑𝑒𝑓𝑒𝑐𝑡 |𝑥𝑖)
+𝑃(𝑛𝑜 𝑑𝑒𝑓𝑒𝑐𝑡 |𝑥𝑖)=𝛽0+𝛽1𝑥𝑖
+For one -unit increase in the x (here: temperature in ℉), the expected
+change in log odds is −0.216.
+Forone-unit increase in x, we expect the odds of O -ring being defect to
+change by a factor of  𝑒−0.216.
+i.e. 𝑥→𝑥+1, then 𝑜𝑑𝑑𝑠 →𝑜𝑑𝑑𝑠 ⋅𝑒−0.216 40
+
+--- SLIDE 41 ---
+Application s
+Used when the dependent variable Y is binary (i.e., Y takes on only two values).
+Examples:
+◦Customer prefers Brand A or Brand B.
+◦Employee chooses to work full -time or part -time.
+◦Loan is delinquent or is not delinquent.
+◦Person voted in last election or did not.
+Logistic regression allows you to predict the probability of a particular categorical response.
+41
+
+--- SLIDE 42 ---
+Logistic Regression and Classification
+The logistic regression can be used to classify  a set of
+observations into two (or possibly more) groups . For example,
+we predict the probabilities of belonging to a certain class given
+covariates.
+  For two groups, we may classify the observation in one groups if
+the probability is below 1/2 and vice versa.
+42
+
+--- SLIDE 43 ---
+Questions
+43
+
+===== END ARINT03.pdf =====
+
+
+===== WEEK 4 =====
+
+===== BEGIN ARINT04.pdf =====
+
+--- SLIDE 1 ---
+15September 2025Autumn Semester 2025
+Zofia BaranczukIntroduction to artificial
+intelligence
+1Zoom + recording
+
+--- SLIDE 2 ---
+Learning goals
+●Understand the basic setup of a classification problem
+●Explain and apply in Python classification trees ; interpret the outcome
+_________________________________________________________
+●Describe and apply in Python bagging , boosting  and random forest
+_________________________________________________________
+●Explain how to use logistic regression to datasets with a binary response
+variable, interpret the output. Apply logistic regression using Python.
+●Explain how logistic regression can be used for classification
+●Explain and apply cross -validation, k -fold cross -validation   2
+
+--- SLIDE 3 ---
+Classification trees
+● Break down the multivariate data into successive
+univariate rules that best separate the data
+● PRO: very easy to understand, explain, visualize
+● CONTRA: non -robust. How could we deal with that?
+3
+
+--- SLIDE 4 ---
+1. Classification Tree Ensembles
+(Bagging, Random Forest, Boosting)
+4
+
+--- SLIDE 5 ---
+Bagging = bootstrap aggregation
+●Take many training sets from the populations (created by
+bootstraping )(bootstrap : https ://seeing -theory.brown.edu/frequentist -
+inference/index.html#section3 )
+●Build a separate prediction model using each training set
+●Average the resulting prediction
+Q1: What would weget in the penguin example from bagging? How
+could we visualize bagging?
+Q2: The trees create din bagging may be very similar to each other. Why
+could that be a problem, how to deal with it ?
+5
+
+--- SLIDE 6 ---
+Bagging
+The color
+corresponds to the
+probability of
+belonging to the
+considered species,
+based on all
+considered trees.
+6
+
+--- SLIDE 7 ---
+Random forest
+●similar to bagging
+●random forest „ decorrelates ” the trees :
+●a random subset of the predictors (“features”) is chosen before
+fitting each new tree or split
+●E.g. for each tree we choose approximately #predictors
+●at each split in the tree, the algorithm is not even allowed to
+consider a majority of  the available predictors
+7
+
+--- SLIDE 8 ---
+Boosting
+●construct a strong classifier from many weak classifiers
+https://quantdare.com/what -is-the-difference -between -bagging -and-boosting/8
+
+--- SLIDE 9 ---
+Boosting vs. bagging
+https://quantdare.com/what -is-the-difference -between -bagging -and-boosting/Boosting: each classifier is trained on data, taking into account the
+previous classifiers’ success. After each training step, the weights of
+data points are redistributed. Misclassified data increases its
+weights to emphasise  the most difficult cases. In this way, subsequent
+learners will focus on them during their training
+9
+
+--- SLIDE 10 ---
+Boosting vs. bagging
+https://quantdare.com/what -is-the-difference -between -bagging -and-boosting/
+ 10
+
+--- SLIDE 11 ---
+Questions
+11
+
+--- SLIDE 12 ---
+Python, 04_01RT
+12
+
+--- SLIDE 13 ---
+4. Logistic regression
+13
+
+--- SLIDE 14 ---
+Space shuttle “Challenger”
+At launch time of this last Challenger mission the ambient
+temperature was 31 ℉.
+14
+
+--- SLIDE 15 ---
+Space shuttle “Challenger”
+Goal: modelling probabilities
+15
+
+--- SLIDE 16 ---
+Logistic function
+The logistic function:
+logit 𝑥=log𝑥
+1−𝑥
+maps the range 0,1 to (−∞,∞)
+Its inverse function maps (−∞,∞) to 0,1
+
+logit−1𝑥=𝑒𝑥
+1+𝑒𝑥16
+
+--- SLIDE 17 ---
+Logistic regression
+Used to model probabilities
+𝑝=𝑒𝛽0+𝛽1𝑥
+1+𝑒𝛽0+𝛽1𝑥
+𝑔𝑝=logit 𝑝=log𝑝
+1−𝑝=𝛽0+𝛽1𝑥
+We will call 𝑔(.) a link function.
+  log𝑝
+1−𝑝 is log odds.17
+
+--- SLIDE 18 ---
+Logistic regression, “Challenger”
+example python (04_02orings_logreg)
+18
+
+--- SLIDE 19 ---
+Interpretation of logistic
+regression coefficients
+In linear regression, we could say:
+If 𝑥1 increases by one, we expect 𝑦 to increase by 𝛽1 (e.g. if the size of the apartment
+increases  by 1sqm, we expect the price to increase by 1000 CHF)
+Here, the influence of 𝑥𝑖 on 𝑝𝑖
+depends on the location.
+Instead, we often talk about log odds:
+log𝑃 𝑜𝑓 𝑑𝑒𝑓𝑒𝑐𝑡
+1−𝑃 𝑜𝑓 𝑑𝑒𝑓𝑒𝑐𝑡=log𝑃 𝑜𝑓 𝑑𝑒𝑓𝑒𝑐𝑡
+𝑃 𝑜𝑓 𝑛𝑜 𝑑𝑒𝑓𝑒𝑐𝑡=𝛽0+𝛽1𝑥𝑖
+
+--- SLIDE 20 ---
+Interpretation of logistic regression
+coefficients
+log𝑃(𝑑𝑒𝑓𝑒𝑐𝑡  |𝑥𝑖)
+1−(𝑃 𝑑𝑒𝑓𝑒𝑐𝑡 |𝑥𝑖)=log𝑃(𝑑𝑒𝑓𝑒𝑐𝑡 |𝑥𝑖)
+𝑃(𝑛𝑜 𝑑𝑒𝑓𝑒𝑐𝑡 |𝑥𝑖)=𝛽0+𝛽1𝑥𝑖
+For one -unit increase in the x (here: temperature in ℉), the expected
+change in log odds is −0.216.
+Forone-unit increase in x, we expect the odds of O -ring being defect to
+change by a factor of  𝑒−0.216.
+i.e. 𝑥→𝑥+1, then 𝑜𝑑𝑑𝑠 →𝑜𝑑𝑑𝑠 ⋅𝑒−0.216 20
+
+--- SLIDE 21 ---
+Applications
+Used when the dependent variable Y is binary (i.e., Y takes on only two values).
+Examples:
+◦Customer prefers Brand A or Brand B.
+◦Employee chooses to work full -time or part -time.
+◦Loan is delinquent or is not delinquent.
+◦Person voted in last election or did not.
+Logistic regression allows you to predict the probability of a particular categorical response.
+21
+
+--- SLIDE 22 ---
+Logistic Regression and Classification
+The logistic regression can be used to classify  a set of
+observations into two (or possibly more) groups . For example,
+we predict the probabilities of belonging to a certain class given
+covariates.
+  For two groups, we may classify the observation in one groups if
+the probability is below 1/2 and vice versa.
+22
+
+--- SLIDE 23 ---
+Questions
+23
+
+--- SLIDE 24 ---
+5. Model validation
+24
+
+--- SLIDE 25 ---
+Quality of a model
+Example 1: the annual bituminous coal production in the USA between 1920 and 1960
+(Makridakis  et al., 1998, Exercise 7.7).
+25Q1: How to measure the
+quality of a model?
+
+--- SLIDE 26 ---
+Quality of a model, variance of the model’s
+prediction
+26
+
+--- SLIDE 27 ---
+Motivation
+Observed value = model( Signal ) + noise
+A model will always try to fit “noise” as well.
+Would we get similar “quality of the model” on new data?
+27
+
+--- SLIDE 28 ---
+Measuring quality of the model
+Performance on unseen data is important.
+How can we estimate performance on data we haven ’t seen?
+ → use a training set for computing the model, testing set  to measure the performance
+28
+
+--- SLIDE 29 ---
+Which model is the best?
+29
+
+--- SLIDE 30 ---
+Which model is the best? Discussion
+What happens if we look at one training set, one testing set only?
+Is it computationally efficient?
+How accurate is the model quality estimate?
+30
+
+--- SLIDE 31 ---
+Cross validation
+Training errors  - from the prediction on the data used in fitting the model
+Testing errors  - from the prediction on the data not used in fitting the model
+Notation: Test set in this setup is often called validation set .
+31
+
+--- SLIDE 32 ---
+Methods of cross validation
+32
+
+--- SLIDE 33 ---
+Training, validation and test sets
+33
+
+--- SLIDE 34 ---
+Training, validation and test sets
+Why report test performance?
+The CV error was used to choose the hyperparameters, so it ’s biased.
+Test set is untouched by tuning → gives an honest generalization estimate.
+34•.
+
+--- SLIDE 35 ---
+Cross validation - summary
+1. It directly measures the thing you are really trying to measure
+(predictive performance on unseen data ).
+2. You can use it to select tuning parameters for more complex
+models.
+
+3. It allows you to compare any two models (provided that you can
+obtain predictions from these models).
+4. Be careful not to validate re -using the data used for some part of fitting the model .
+35
+
+--- SLIDE 36 ---
+Cross validation python 04_03CV
+36
+
+--- SLIDE 37 ---
+Questions
+37
+
+--- SLIDE 38 ---
+Appendi x
+38
+
+--- SLIDE 39 ---
+Why bootstrap?
+One goal of inferential statistics:  to determine the value of a parameter of a population.
+It is too expensive or even impossible to measure this directly →  use statistical sampling .
+Statistical sampling -We sample a population, measure a statistic of this sample, and then use this statistic
+to say something about the corresponding parameter of the population.
+How can we get the margin of error for the estimate of the parameter?
+
+39
+
+--- SLIDE 40 ---
+Bootstrap
+https://seeing -theory.brown.edu/frequentist -inference/index.html#section3
+40
+
+--- SLIDE 41 ---
+Example: bootstrap for linear regression
+41
+To get the margin of error:
+In case of a simulation:
+-Resampling 𝑥,𝑦
+-For given 𝑥, resample 𝑦
+Otherwise: bootstrap –
+sample from available pairs
+of (𝑥,𝑦)
+
+--- SLIDE 42 ---
+Bootstrap summary
+1. The bootstrap principle: resample with replacement from a sample, use that to approximate the
+sampling distribution
+2. Derive estimates of standard errors and confidence intervals for complex estimators of complex
+parameters of the distribution
+3. Check the stability of the results
+42
+
+===== END ARINT04.pdf =====
+
+
+===== WEEK 5 =====
+
+===== BEGIN ARINT05.pdf =====
+
+--- SLIDE 1 ---
+Autumn Semester 2025
+Zofia BaranczukIntroduction to artificial
+intelligence
+1Zoom + recording
+
+--- SLIDE 2 ---
+2
+
+--- SLIDE 3 ---
+Week0 5: Unsupervised learning
+(clustering and PCA)
+3
+
+--- SLIDE 4 ---
+Learning goals
+●Describe different clustering methods
+●Carry out cluster analysis using Python
+●Interpret the outcome of clustering
+●(Write a function in Python )
+_________________________________________________________
+●Explain motivation for PCA
+●Carry out a principal component analysis using Python
+●Explain PCA
+4
+
+--- SLIDE 5 ---
+1. Motivation, basic concepts
+5
+
+--- SLIDE 6 ---
+Why clustering?
+6
+
+--- SLIDE 7 ---
+Objectives of clustering
+• Discover structures and patterns in (high -
+dimensional) data.
+• Group data with similar patterns together.
+• This reduces the complexity and facilitates
+interpretation.
+7
+
+--- SLIDE 8 ---
+Clustering algorithms
+Hierarchical clustering:
+● single linkage
+● complete linkage
+● Ward’s method
+K-means clustering
+Model -Based Clustering
+8
+
+--- SLIDE 9 ---
+Basic concepts
+Individuals                    Observations
+1
+2
+3
+4
+5
+…
+nAllocate into k
+groups, k unknown𝑦11, 𝑦12, …, 𝑦1𝑝
+𝑦21, 𝑦22, …, 𝑦2𝑝
+𝑦n1, 𝑦n2, …, 𝑦n𝑝
+9
+
+--- SLIDE 10 ---
+Basic concepts
+1
+2
+3
+4
+5
+…
+n
+k clusters
+10
+
+--- SLIDE 11 ---
+Questions
+11
+
+--- SLIDE 12 ---
+2. Hierarchical Clustering
+12
+
+--- SLIDE 13 ---
+Hierarchical clustering
+13
+https://towardsdatascience.com/the -5-clustering -algorithms -data -scientists -
+need -to-know -a36d136ef68
+
+--- SLIDE 14 ---
+Hierarchical clustering as dendrogram
+https://towardsdatascience.com/the -5-
+clustering -algorithms -data -scientists -
+need -to-know -a36d136ef68 14
+
+--- SLIDE 15 ---
+What is a dendrogram?
+A graphic to display a hierarchical sequence of clustering assignments.
+1. Each node represents a group
+2. Each leaf node is a singleton (i.e., a group containing a single data point )
+3. Root node is the group containing the whole data set
+4. Each internal node has two (in hierarchical clustering) daughter nodes (children), representing the the
+groups that were merged to form it
+15
+
+--- SLIDE 16 ---
+Dissimilarity
+In order to  decide which groups to merge, we need to define dissimilarity.
+Dissimilarity  ⅆⅈ,𝑗 between two observations or ⅆ𝐶𝑖,𝐶𝑗 between two clusters
+1. Symmetry: 𝒅(𝒂,𝒃) = 𝒅(𝒃,𝒂),
+2. Positivity: 𝒅(𝒂,𝒃) ≥ 𝟎,
+3. 𝒅(𝒂,𝒃) increases as the dissimilarity between a and b increases .
+We will use Euclidean distance.
+16
+
+--- SLIDE 17 ---
+How to define the dissimilarity between the groups?
+We can use Euclidean distance
+as the dissimilarity between
+single observations.
+How to define the
+dissimilarity between the
+groups of observations ?
+(answers on the next three
+slides)
+17
+
+--- SLIDE 18 ---
+Single linkage
+Single linkage (i.e., nearest -neighbor linkage):
+the dissimilarity between two groups is the smallest
+dissimilarity  between two points in these groups
+http://www.stat.cmu.edu/~ryantibs/datamining/lectures/05 -clus2.pdf18
+
+--- SLIDE 19 ---
+Complete linkage
+Complete linkage (i.e., furthest -neighbor linkage):
+the dissimilarity between two groups is the largest
+dissimilarity between two points in these groups.
+19
+
+--- SLIDE 20 ---
+Ward method
+Proximity between two clusters is the magnitude by which
+the summed square in their joint cluster will be greater
+than the combined summed square in these two clusters .
+At each step find the pair of clusters that leads to
+minimum increase in total within -cluster variance after
+merging
+Source: https://livebook.manning.com/book/machine -learning -for-mortals -mere -and-
+otherwise/chapter -17/v -7/6620
+
+--- SLIDE 21 ---
+Dissimilarity between the groups
+•The Ward Method :
+the distance between two clusters, A and B, is how much the sum of
+squares will increase when we merge them .
+•The Complete Linkage Method :
+the distance between clusters is the maximum distance between their
+members.
+•The Single Linkage Method :
+the distance between two clusters is the minimum distance between
+their members .
+21
+
+--- SLIDE 22 ---
+Complete Linkage vs Single Linkage
+Data: {1, 3, 6, 10}
+How would the clustering look like for this data set in:
+A) Complete Linkage
+B) Single Linkage
+22
+
+--- SLIDE 23 ---
+Complete Linkage vs Single Linkage
+Data: {1, 3, 6, 10}
+Complete Linkage
+1. (1, 3), 6, 10;
+2. (1, 3), (6, 10);
+3. (1, 3, 6, 10)
+23Single Linkage
+1. (1, 3), 6, 10;
+2. (1, 3, 6), 10;
+3. (1, 3, 6, 10)
+
+--- SLIDE 24 ---
+Questions . Python 05_01clustering
+24
+
+--- SLIDE 25 ---
+3. K-means clustering
+25
+
+--- SLIDE 26 ---
+K-means clustering
+26
+
+--- SLIDE 27 ---
+K-means clustering
+1. Start with k cluster centers .
+2. Assign observations to the nearest cluster center.
+3. Recompute the k cluster centers (mean of observations assigned to each cluster).
+4. If centers are the same as before then stop, otherwise go to step 2.
+27
+
+--- SLIDE 28 ---
+K-means algorithm
+● Assignment Step: Each observation is assigned to the cluster whose mean yields the smallest within -
+cluster sum of squares. Since the sum of squares is the squared Euclidean distance, this is intuitively
+the “nearest” mean.
+● Update Step:  The centroids, or means, of the observations in the new clusters are calculated
+28
+
+--- SLIDE 29 ---
+Questions
+29
+
+--- SLIDE 30 ---
+Python: 05_01clustering
+30
+
+--- SLIDE 31 ---
+4. Model -based clustering
+31
+
+--- SLIDE 32 ---
+Model based clustering
+32
+
+--- SLIDE 33 ---
+Model -based clustering
+● Consider  the data as coming from a distribution  that is mixture of two or more clusters
+● The model -based clustering uses a soft assignment , where each data point has a probability of
+belonging to each cluster .
+● Each cluster 𝒌 is modeled by the normal distribution  which is characterized by the parameters:
+𝝁𝒌: mean vector, 𝜮𝒌: covariance matrix ,
+● An associated probability in the mixture. Each point has a probability of belonging to each cluster.
+33
+
+--- SLIDE 34 ---
+Model -based clustering
+● Estimation Step: find the expected value of the full data log -likelihood given the observed data and
+current parameter estimates. In the Estimation Step , you calculate the probability that each data
+point belongs to each cluster (or model). This means that every point has some probability of being
+part of each cluster, not just a hard assignment to one.
+● Maximization Step: Maximize the expression over current parameter values to find the next
+parameter estimates. In the Maximization Step , you use these probabilities to update the parameters
+for each cluster. So, instead of assigning each point only to its most likely cluster, you adjust the
+parameters by considering all points but weigh them by how likely they are to belong to each cluster.
+34
+
+--- SLIDE 35 ---
+Python: 05_01clustering
+35
+
+--- SLIDE 36 ---
+5. Practical issues with clustering
+36
+
+--- SLIDE 37 ---
+Choosing the clustering method
+37
+
+--- SLIDE 38 ---
+Choosing the clustering method
+38
+
+--- SLIDE 39 ---
+https://towardsdatascience.com/the -5-clustering -algorithms -data -scientists -need -to-know -a36d136ef6839
+
+--- SLIDE 40 ---
+How to measure the quality of clustering?
+40
+
+--- SLIDE 41 ---
+Clustering is an unsupervised learning
+algorithm
+Supervised learning:
+The training data have label indicating the class of
+observations.
+New data is classified based on the training set
+Cross validationUnsupervised learning:
+The class labels of training data
+is unknown
+Given a set of measurement,
+with the aim of establishing the
+existence of classes, clusters,
+structure in the data
+Methods like cross validation will not work to measure the quality of clustering
+41
+
+--- SLIDE 42 ---
+Silhouette plot
+How homogeneous  are the clusters?
+Are there observations  that are outlying ?
+The silhouette plot displays a measure of how close each point in one cluster is to points in the
+neighboring clusters . This measure has a range of [ -1, 1].
+Silhouette coefficients near +1 indicate that the sample is far away from the neighboring clusters .
+A value of 0 indicates that the sample is on or very close to the decision boundary between two
+neighboring clusters ,
+and negative values indicate that those samples might have been assigned to the wrong cluster.
+42
+
+--- SLIDE 43 ---
+Silhouette score (for a single point)
+43
+
+--- SLIDE 44 ---
+Silhouette plot: example
+44
+
+--- SLIDE 45 ---
+Silhouette plot: example
+45
+
+--- SLIDE 46 ---
+Clusters found in Random Data
+46
+
+--- SLIDE 47 ---
+Practical issues with clustering
+●Should the observations or features first be standardized in some way?
+●In the case of hierarchical clustering,
+○What dissimilarity measure should be used?
+○What type of linkage should be used?
+○Where should we cut the dendrogram in order to obtain clusters?
+●In the case of K -means clustering, how many clusters should we look
+for in the data?
+There is no single right answer
+47
+
+--- SLIDE 48 ---
+6. Motivation for PCA
+48
+
+--- SLIDE 49 ---
+Example 1
+Human Genome size: over 3 billion base pairs
+grouping ofgenetic data.Source:
+https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0160270
+ We can show (and analyze) very complex data in
+2D.
+49
+
+--- SLIDE 50 ---
+Why to reduce dimensions?
+50
+
+--- SLIDE 51 ---
+Why to reduce dimensions?
+• Visualization
+• Modelling : fewer dimensions → better generalization
+• Further processing
+• Data compression
+51
+
+--- SLIDE 52 ---
+Dimensionality reduction
+Feature Elimination:
+Reduce the feature space by eliminating features.
+Feature Extraction
+Create “new” independent variables, where each “new” independent variable is a combination
+of each of the “old” independent variables.
+52
+
+--- SLIDE 53 ---
+Principal components analysis
+Goal:
+Capture  the essence of the data  in a few principal components , which convey the most
+variation in the dataset.
+Idea :
+Create the variables being linear combinations of the original variables.
+53
+
+--- SLIDE 54 ---
+Example  2
+We want to reduce the number of
+dimen sions from 2 to 1. Which
+dimen sion would you choose?
+If we want to keep all the
+information, what would you
+choose as the second dimen sion?
+54
+
+--- SLIDE 55 ---
+Example 2
+Why did you choose th ese directions?
+55
+
+--- SLIDE 56 ---
+Principal Component Analysis: to minimize the
+residuals  and maximize the variance
+56
+
+--- SLIDE 57 ---
+Questions
+57
+
+--- SLIDE 58 ---
+Example 3
+All plots present the same data set.
+Which way of presenting the data in 2D, A, B or C,
+allows you to see “the best” the structure of this
+data set?
+Source: https://setosa.io/ev/principal -component -analysis/
+58
+
+--- SLIDE 59 ---
+Example 3
+All plots present the same data set. Which way of
+presenting the data in 2D, A, B or C, allows you to
+see “the best” the structure of this data set?  B
+Source: https://setosa.io/ev/principal -component -analysis/
+59
+
+--- SLIDE 60 ---
+Example 3
+The PCA transformation ensures that
+the horizontal axis PC1 has the most variation (see the plot on the right, note standard deviation of x, y, z,
+and standard deviation of pc1, pc2, pc3 )
+the vertical axis PC2 the second -most
+and a third axis PC3 the least. PC3 is the one we drop.
+60
+
+--- SLIDE 61 ---
+So far:
+There might exist “better” dimensions than the original ones to represent the data.
+It might be possible to use only a subset of dimensions
+61
+
+--- SLIDE 62 ---
+Questions
+62
+
+--- SLIDE 63 ---
+PCA in R
+sdev : the standard deviations of the principal components
+rotation : the matrix of variable loadings (columns are eigenvectors)
+center : the variable means (means that were subtracted)
+scale : the variables’ standard deviations (the scaling applied to each variable)
+x: The coordinates of the individuals (observations) on the principal components, called also
+scores 63
+
+--- SLIDE 64 ---
+PCA, explained variance
+64
+
+--- SLIDE 65 ---
+PCA in python
+65
+
+--- SLIDE 66 ---
+Changing the basis of a vector space
+Vector 𝒚 can be expressed using another basis of linear space.
+Principal Components Analysis : changing the basis of linear space in  such a
+way, that we can capture the most variability in the data in the first dimensions.
+If you would like to get more intuition about changing the basis of a linear space (12:50
+min): https://www.youtube.com/watch?v=P2LTAUO1TdA&app=desktop
+66
+
+--- SLIDE 67 ---
+Principal Component Analysis
+terminology
+PCA finds an orthogonal basis in  ℝ𝑝 , 𝒆𝟏,𝒆𝟐,…,𝒆𝒑, and represents the vector  𝒚 as
+𝒚=෍
+𝑗=1𝑝
+𝑢𝑗⋅𝒆𝒋
+Dimension reduction is achieved when the reconstruction of 𝒚 is built on fewer loadings  and
+the vector is approximated by:
+ 𝒚≈෍
+𝑗=1𝑘
+𝑢𝑗⋅𝒆𝒋    where 𝑘<𝑝scores loadings
+67
+
+--- SLIDE 68 ---
+Python: 05_02PCA
+68
+
+===== END ARINT05.pdf =====
+
+
+===== WEEK 6 =====
+
+===== BEGIN ARINT06.pdf =====
+
+--- SLIDE 1 ---
+Autumn Semester 2025
+Zofia BaranczukIntroduction to artificial
+intelligence
+1Zoom + recording
+
+--- SLIDE 2 ---
+Week0 6: Unsupervised learning
+(clustering example with weekend activities
+and PCA)
+2
+
+--- SLIDE 3 ---
+Learning goals
+●Describe different clustering methods
+●Carry out cluster analysis using Python
+●Interpret the outcome of clustering
+●(Write a function in Python; a function in pseudocode as a warm -up)
+_________________________________________________________
+●Explain motivation for PCA
+●Carry out a principal component analysis using Python
+●Explain PCA
+3
+
+--- SLIDE 4 ---
+Activities preferences (asan example forclustering
+and motivation forPCA)
+https://forms.gle/ edsaJkh8ggWSvttK8
+And let’s seewhich group you could form forweekend activities .
+Python 06_01activities.
+The data setwill beuploaded assoon asyou fillin thequestionnaire .
+4
+
+--- SLIDE 5 ---
+Discussion
+● 13 questions arequite a lot. How could wevisualize itin a meaningful way?
+5
+
+--- SLIDE 6 ---
+1. Motivation for PCA
+6
+
+--- SLIDE 7 ---
+Example 1
+Human Genome size: over 3 billion base pairs
+grouping ofgenetic data.Source:
+https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0160270
+ We can show (and analyze) very complex data in
+2D.
+7
+
+--- SLIDE 8 ---
+Why to reduce dimensions?
+8
+
+--- SLIDE 9 ---
+Why to reduce dimensions?
+• Visualization
+• Modelling: fewer dimensions → better generalization
+• Further processing
+• Data compression
+9
+
+--- SLIDE 10 ---
+Dimensionality reduction
+Feature Elimination:
+Reduce the feature space by eliminating features.
+Feature Extraction
+Create “new” independent variables, where each “new” independent variable is a combination
+of each of the “old” independent variables.
+10
+
+--- SLIDE 11 ---
+Principal components analysis
+Goal:
+Capture  the essence of the data  in a few principal components , which convey the most
+variation in the dataset.
+Idea :
+Create the variables being linear combinations of the original variables.
+11
+
+--- SLIDE 12 ---
+Example  2
+We want to reduce the number of
+dimen sions from 2 to 1. Which
+dimen sion would you choose?
+If we want to keep all the
+information, what would you
+choose as the second dimen sion?
+12
+
+--- SLIDE 13 ---
+Example 2
+Why did you choose th ese directions?
+13
+
+--- SLIDE 14 ---
+Principal Component Analysis: to minimize the
+residuals  and maximize the variance
+14
+
+--- SLIDE 15 ---
+Questions
+15
+
+--- SLIDE 16 ---
+Example 3
+All plots present the same data set.
+Which way of presenting the data in 2D, A, B or C,
+allows you to see “the best” the structure of this
+data set?
+Source: https://setosa.io/ev/principal -component -analysis/
+16
+
+--- SLIDE 17 ---
+Example 3
+All plots present the same data set. Which way of
+presenting the data in 2D, A, B or C, allows you to
+see “the best” the structure of this data set?  B
+Source: https://setosa.io/ev/principal -component -analysis/
+17
+
+--- SLIDE 18 ---
+Example 3
+The PCA transformation ensures that
+the horizontal axis PC1 has the most variation (see the plot on the right, note standard deviation of x, y, z,
+and standard deviation of pc1, pc2, pc3 )
+the vertical axis PC2 the second -most
+and a third axis PC3 the least. PC3 is the one we drop.
+18
+
+--- SLIDE 19 ---
+So far:
+There might exist “better” dimensions than the original ones to represent the data.
+It might be possible to use only a subset of dimensions
+19
+
+--- SLIDE 20 ---
+Questions
+20
+
+--- SLIDE 21 ---
+PCA in R
+sdev : the standard deviations of the principal components
+rotation : the matrix of variable loadings (columns are eigenvectors)
+center : the variable means (means that were subtracted)
+scale : the variables’ standard deviations (the scaling applied to each variable)
+x: The coordinates of the individuals (observations) on the principal components, called also
+scores 21
+
+--- SLIDE 22 ---
+PCA, explained variance
+22
+
+--- SLIDE 23 ---
+PCA in python
+23
+
+--- SLIDE 24 ---
+A vector as a sum of basis vectors
+Let 𝒚 be a realization of a random vector.
+In the original dimensions, I would express 𝒚 e.g. in such a way:
+𝑦=−2⋅1,0+1⋅0,1
+24
+
+--- SLIDE 25 ---
+Changing the basis of a vector space
+Vector 𝒚 can be expressed using another basis of linear space.
+Principal Components Analysis : changing the basis of linear space in  such a
+way, that we can capture the most variability in the data in the first dimensions.
+If you would like to get more intuition about changing the basis of a linear space (12:50
+min): https://www.youtube.com/watch?v=P2LTAUO1TdA&app=desktop
+25
+
+--- SLIDE 26 ---
+Changing the basis of a vector space
+Vector 𝒚 can be expressed using another basis of linear space.
+Principal Components Analysis : changing the basis of linear space in  such a
+way, that we can capture the most variability in the data in the first dimensions.
+If you would like to get more intuition about changing the basis of a linear space (12:50
+min): https://www.youtube.com/watch?v=P2LTAUO1TdA&app=desktop
+26
+
+--- SLIDE 27 ---
+Principal Component Analysis
+terminology
+PCA finds an orthogonal basis in  ℝ𝑝 , 𝒆𝟏,𝒆𝟐,…,𝒆𝒑, and represents the vector  𝒚 as
+𝒚=෍
+𝑗=1𝑝
+𝑢𝑗⋅𝒆𝒋
+Dimension reduction is achieved when the reconstruction of 𝒚 is built on fewer loadings  and
+the vector is approximated by:
+ 𝒚≈෍
+𝑗=1𝑘
+𝑢𝑗⋅𝒆𝒋    where 𝑘<𝑝scores loadings
+27
+
+--- SLIDE 28 ---
+Variance -covariance matrix
+28
+
+--- SLIDE 29 ---
+Variance -covariance matrix and its eigen
+decomposition
+29
+
+--- SLIDE 30 ---
+How to choose the principal
+components?
+stat.cmu.edu/~cshalizi/uADA/12/lectures/ch18.pdf𝜖1 is minimized if and only if 𝒆𝟏 is the eigenvector  of the variance/covariance matrix 𝜮=Var 𝒚
+associated with its largest eigenvalue  𝜆1 (*).
+By iterating this procedure for the other modes of variability,
+   one finds that the eigenvectors of the covariance matrix 𝜮 build a basis system
+    𝒆𝑗,𝑗=1,…,𝑝, corresponding to the desired principal modes of variability.
+(*) Proof, that the direction with the largest variance and with the smallest error, is the eigenvector with
+the largest eigenvalue: stat.cmu.edu/~cshalizi/uADA/12/lectures/ch18.pdf
+30
+
+--- SLIDE 31 ---
+PCA algorithm
+Center the data (subtract the mean of each column from the values in the corresponding column)
+Centered data points → variance covariance matrix 𝜮
+Compute eigen values ( 𝝀𝟏,…,𝝀𝒑) and eigen vectors of 𝚺
+Arrange eigen values in decreasing order.
+Choose a number of  dimensions 𝒌, that you would like to use (to discuss later how), and select 𝒌 largest
+eigenvalues
+Select eigenvectors  corresponding to the selected eigenvalues and normalize them (divide by their length) →
+{𝑒1,𝑒2,…,𝑒𝑝}
+Represent the data as σ𝒊=𝟏𝒌𝒖𝒊⋅𝒆𝒊  (i.e. using a different basis, and in 𝑝 dimensions)
+31
+
+--- SLIDE 32 ---
+PCA - data standardization
+In PCA, variables are often scaled  (i.e. standardized).
+Particularly recommended when variables are measured in different scales (e.g: kilometers vs.
+centimeters);
+otherwise, the PCA outputs will be severely affected.
+The goal is to make the variables comparable. Variables are scaled to have:
+ i) standard deviation one
+ ii) mean zero.
+With rescaling, PCA translates to an eigenvalue decomposition of the empirical correlation  matrix.
+32
+
+--- SLIDE 33 ---
+How many features to keep?
+Variance explained by k first principal components 𝑃𝐶1+𝑃𝐶2+
+⋯+𝑃𝐶𝑘
+= (𝜆₁+ 𝜆₂ + …+𝜆𝑘)/(𝜆₁+ 𝜆₂ + …+𝜆𝑛)
+Method 1: Proportion of variance explained (e.g.75%)
+Method 2: Scree plot : identifying the point where adding a new
+feature has a significant drop in variance explained relative to the
+previous feature
+33
+
+--- SLIDE 34 ---
+Is PCA the correct choice?
+● Multiple variables  that should be measured at the continuous level
+● Linear relationship between all variables . The reason for this assumption is that a PCA is
+based on Pearson correlation coefficients, and as such, there needs to be a linear relationship
+between the variables.
+● Sampling adequacy , which simply means that for PCA to produce a reliable result, large
+enough sample sizes are required.
+● Suitable for data reduction . Effectively, you need to have adequate correlations between the
+variables in order for variables to be reduced to a smaller number of components.
+● No significant outliers . Outliers are important because these can have a disproportionate
+influence on your results.
+34
+
+--- SLIDE 35 ---
+When will PCA efficiently reduce
+dimensions?
+35
+
+--- SLIDE 36 ---
+When will PCA efficiently reduce
+dimensions?
+In the plot on the right. We will have very large difference between eigenvalues.
+So using only one dimension will explain already a lot of variance.
+36
+
+--- SLIDE 37 ---
+Is PCA the right  choice?
+● Do you want to reduce the number of variables, but aren’t able to identify variables to
+completely remove from consideration?
+● Do you want to ensure your variables are independent of one another?
+● Are you comfortable making your independent variables less interpretable?
+When PCA is part of a model, we fit it on training only and project test; for pure EDA, use all
+data.
+37
+
+--- SLIDE 38 ---
+Python: 06_02PCA
+38
+
+--- SLIDE 39 ---
+Quiz
+https://forms.gle/ 1exPEA7qar39c7S9A
+39
+
+--- SLIDE 40 ---
+Python discussion
+-„Everyone will beable tocode“ ( from homework 1)
+-vibe coding isbetter than nocoding
+-shall I move working with thecode more totheself(+ chatGPT ) study , more discussions in
+class ?, plus time forquestions
+40
+
+===== END ARINT06.pdf =====
+
+
+===== WEEK 7 =====
+
+===== BEGIN ARINT07.pdf =====
+
+--- SLIDE 1 ---
+Autumn Semester 2025
+Zofia BaranczukIntroduction to artificial
+intelligence
+1Zoom + recording
+
+--- SLIDE 2 ---
+Week07: Neural Networks
+2
+
+--- SLIDE 3 ---
+Learning goals
+•Understand the concept of (machine) learning
+•Describe theconcept ofa neutral network (including input layer ,
+hidden layers , output layer , neuron , activation function , weights ,
+forward propagation , backward propagation , loss function ,
+hyperparameters ofthenetwork).
+•Describe how a convolutional neural network works .
+•(Forhomeworks : Classify images using a neural network in python .)
+Interpret theresults ofclassifying images using a neural network in
+Python
+3
+
+--- SLIDE 4 ---
+1. Motivation
+4
+
+--- SLIDE 5 ---
+Motivation
+5
+
+--- SLIDE 6 ---
+Example: neural networks for image
+recognition
+6
+Quelle: https://developer.apple. com/ library /ios/documentation/Performance/ Conceptual /vImage /
+ConvolutionOperations /ConvolutionOperations.html,
+
+--- SLIDE 7 ---
+Example: neural networks for image
+recognition
+7
+𝑥1
+𝑥2
+Q: how could we choose weights w1, w2,
+to recognize an image with at least one
+white pixel (out of 2)?  Goal of these examples:  See what kinds of patterns  a neural
+network can represent.
+
+--- SLIDE 8 ---
+Example: neural networks for image
+recognition
+8
+𝑥1
+𝑥2
+Q: how could we choose weights w1, w2,
+to recognize an image with at least one
+white pixel (out of 2)?
+
+--- SLIDE 9 ---
+Example: neural networks for image
+recognition
+9
+𝑥1
+𝑥2
+Q: how could we choose weights w1, w2,
+to recognize an image with both white
+pixels ?
+
+--- SLIDE 10 ---
+Example: neural networks for image
+recognition
+10
+𝑥1
+𝑥2
+Q: how could we choose weights w1, w2,
+to recognize an image exactly one white
+pixel ?
+
+--- SLIDE 11 ---
+Example: XOR
+Idea: a2 is modelling (x1 or x2 )
+A1 is modelling (not x1 or not x2 )
+Then (a1 and a2) is modelling x1 xor
+x2 .
+11
+
+--- SLIDE 12 ---
+Example: XOR
+•We decide in OR gate if there is
+at least one white pixel
+•We decide in NOT AND gate if
+there is at least one pixel which is
+not white
+•We combine these two
+conditions using AND gate. So in
+the AND gate in this network, we
+will have an answer if we have at
+least one white and one black
+pixel.
+12
+
+--- SLIDE 13 ---
+Why XOR matters
+Some patterns cannot be separated with a single straight line.
+Stacking layers lets the network represent more complex patterns.
+13
+
+--- SLIDE 14 ---
+So far:
+•Inputs go into neurons
+•Each neuron combines the input values with different importance
+(weights )
+•Then an activation function decides the output
+•Stacking many layers allows complex patterns
+14
+
+--- SLIDE 15 ---
+Questions?
+15
+
+--- SLIDE 16 ---
+2. Architecture of neural networks
+16
+
+--- SLIDE 17 ---
+Basic features ofa neural network
+•A network architecture :
+•A loss oroptimization function :
+•A training algorithm :
+17
+Desired
+output
+
+--- SLIDE 18 ---
+Neural networks architecture, single layer
+18
+
+--- SLIDE 19 ---
+Neural networks architecture
+19
+
+--- SLIDE 20 ---
+Neural networks: digit recognition, input
+https://www.youtube.com/watch?v=aircAruvnKk&t=608
+s
+20
+
+--- SLIDE 21 ---
+Neural network: digit recognition example
+21
+
+--- SLIDE 22 ---
+Neural network: digit recognition example
+22
+
+--- SLIDE 23 ---
+Example: digit recognition
+23
+
+--- SLIDE 24 ---
+Questions
+24
+
+--- SLIDE 25 ---
+Activation function
+•Activation functions determine the output of a neural network. The
+function is attached to each neuron in the network and determines
+whether it should be activated (“fired”) or not .
+•Activation functions also help normalize the output of each neuron
+to a range between 1 and 0 or between -1 and 1.
+•If several neurons are used sequentially, the output of one is used as
+input of the next.
+25
+
+--- SLIDE 26 ---
+Classical activation functions
+26
+Source: https://www.barelysignificant.com/slides/vendredi_quanti_2021/vendredi_quantis#12
+
+--- SLIDE 27 ---
+Activation function
+Q: Why do we need activation functions? Why not just use the
+weighted sum of inputs from the previous layer?
+https://playground.tensorflow.org/
+27
+
+--- SLIDE 28 ---
+Activation function
+Q: Why do we need activation functions? Why not just use the
+weighted sum of inputs from the previous layer?
+A: otherwise, we would only have a linear combinations of the input.
+28
+
+--- SLIDE 29 ---
+Questions
+So far:
+•Input
+•Hidden layers with the weights
+•Activation function
+Q: How can we find the weights?
+29
+
+--- SLIDE 30 ---
+3. Learning
+30
+
+--- SLIDE 31 ---
+Training of neural network
+An automatic process, involving a loss function and a rule for updating
+the model.
+Update the model
+31
+
+--- SLIDE 32 ---
+Loss function s
+Squared error loss:
+𝐿𝑜𝑠𝑠=෍
+𝑖𝑦𝑖−ො𝑦𝑖2
+Source: https://towardsdatascience.com/deep -learning -which -
+loss-and-activation -functions -should -i-use-ac02f1c56aa8
+32
+
+--- SLIDE 33 ---
+Loss function s
+Binary cross entropy
+𝐿𝑜𝑠𝑠=𝑌−log𝑌𝑝𝑟𝑒𝑑+(1−𝑌)(−log(1−𝑌𝑝𝑟𝑒𝑑))
+Cross entropy:
+𝐿𝑜𝑠𝑠=−෍
+𝑖𝑌log(𝑌𝑝𝑟𝑒𝑑)
+Source: https://towardsdatascience.com/understanding -binary -cross -entropy -log-loss-a-visual -explanation -a3ac6025181a
+33
+
+--- SLIDE 34 ---
+Multiclass cross entropy
+34
+
+--- SLIDE 35 ---
+Backpropagation
+35
+Source: https://baptiste -monpezat.github.io/blog/stochastic -
+gradient -descent -for-machine -learning -clearly -explainedHere: the loss function depends only
+on two weights.
+1. Start at random point.
+2. Look for a direction in which
+your loss will decreases the
+quickest.
+3. Make a step in this direction.
+4. Adjust step size.
+5. Repeat.
+
+--- SLIDE 36 ---
+Fitting neural networks
+36
+
+--- SLIDE 37 ---
+https://medium.com/datathings/neural -networks -and-
+backpropagation -explained -in-a-simple -way-f540a3611f5e
+37
+
+--- SLIDE 38 ---
+Fitting neural networks
+•Start with values ( often random ) for the network parameters ( 𝒘𝒊𝒋weights
+and𝒃𝒋biases ).
+•Take a set of examples of input data and pass them through the network to
+obtain their prediction .
+•Compare these predictions obtained with the values of expected labels and
+calculate the loss with them.
+•Perform the backpropagation  in order to  propagate this loss to each and every
+one of the parameters that make up the model of the neural network.
+•Use this propagated information to update the parameters of the neural network
+with the gradient descent in a way that the total loss is reduced, and a better
+model is obtained.
+•Continue iterating in the previous steps until we consider that we have a good
+model.
+38
+
+--- SLIDE 39 ---
+Questions
+39
+
+--- SLIDE 40 ---
+4. Practical aspects
+40
+
+--- SLIDE 41 ---
+Fitting a neural network
+Fitting is done in batches and epoches.
+•one epoch : one forward pass and one backward pass of all the
+training examples;
+•batch  size: the number of training examples in one forward and
+backward pass,
+41
+
+--- SLIDE 42 ---
+Overfitting
+Q1: Why do we expect it?
+Q2: How can we deal with it?
+42
+
+--- SLIDE 43 ---
+Addressing overfitting
+•Training set + validation set
+•But: then we don’t fix the overfitting . We are only aware of it.
+•Use dropout ( A dropout layer randomly drops some of the
+connections between layers. )
+•Regularization
+•Early Stopping
+•…
+43
+
+--- SLIDE 44 ---
+Dropout
+During training, some number of layer outputs are randomly ignored or “ dropped
+out.” This has the effect of making the layer look -like and be treated -like a layer with
+a different number of nodes and connectivity to the prior layer. In effect, each update
+to a layer during training is performed with a different “ view ” of the configured layer.
+44
+
+--- SLIDE 45 ---
+Choosing hyperparameters. Discussion
+45
+
+--- SLIDE 46 ---
+Python. 07_01NN
+Recap questions:
+•Why do weneed activation functions ?
+What would happen ifwejust passed theweighted sums forward without anyactivation (orused only linear
+activation )?
+•Why do neural networks need multiple layers ?
+What happens ifweonly usea single layer ?
+•What areweights and biases in a neural network?
+•What isa loss function and why isitimportant ?
+•What does itmean to“train ” a neural network?
+How does a neural network “ learn ”?
+•What isbackpropagation and why isitimportant fortraining neural networks ?
+46
+
+--- SLIDE 47 ---
+Deep learning
+Neural networks with multiple layers of processing , having  a hierarchy
+of increasing complexity and abstraction
+E.g. convolutional NN
+47
+
+--- SLIDE 48 ---
+5. Convolutional Neural Networks
+48
+
+--- SLIDE 49 ---
+Convolutional Neural Networks
+Designed for images
+Learn local patterns
+Use small filters that slide across the image
+Until Visual Transformers –state -of-the-art for image recognition. Still
+commonly used (more data -efficient)
+49
+
+--- SLIDE 50 ---
+Convolutional Neural Networks
+50
+ Source: https ://mriquestions.com/deep -network -types.html#
+
+--- SLIDE 51 ---
+Convolution
+51
+
+--- SLIDE 52 ---
+Convolution
+Source: https://ujjwalkarn.me/2016/08/11/intuitive -explanation -convnets/
+52
+
+--- SLIDE 53 ---
+53
+
+--- SLIDE 54 ---
+https://ujjwalkarn.me/2016/08/11/intuitive -explanation -convnets/
+54
+
+--- SLIDE 55 ---
+Pooling
+55
+
+--- SLIDE 56 ---
+Activation
+56
+
+--- SLIDE 57 ---
+CNN example
+57
+
+--- SLIDE 58 ---
+Summary
+•The idea of a neural network
+•Architecture, activation function, loss function, backpropagation
+•Convolutional neural networks for image recognition
+58
+
+--- SLIDE 59 ---
+Questions
+https://forms.gle/ as13iJ11QhCTTz7U9
+59
+
+--- SLIDE 60 ---
+Python:07_02CNN
+60Stop recording
+
+===== END ARINT07.pdf =====
+
+
+===== WEEK 8 =====
+
+===== BEGIN ARINT08.pdf =====
+
+--- SLIDE 1 ---
+Autumn Semester 2025
+Zofia BaranczukIntroduction to artificial
+intelligence
+1Zoom + recording
+
+--- SLIDE 2 ---
+Week08: Natural Language Processing
+2Natural Language Processing (NLP) - technology that allows
+computers to interpret, manipulate, and comprehend human
+language .
+Our focus: Large Language Models
+
+--- SLIDE 3 ---
+Learning goals
+•Explain what Large Language Models (LLMs) do (predict next token).
+•Describe how text becomes numbers (tokenization → embeddings).
+•Understand why contextual embeddings capture meaning.
+•Explain attention  in the context of text processing in LLM .
+•Explain the main steps of training LLM
+•Explain  the main  ideas  of RAG, and understand the difference between
+using RAG and an LLM without RAG
+•Apply  a RAG ( e.g. Notebook LM) for your selected documents
+•Explain  Tool calling
+•Critically evaluate model outputs
+3
+
+--- SLIDE 4 ---
+1. Motivation
+4
+
+--- SLIDE 5 ---
+Motivation
+5LLMs Applications :
+•Writing support & summarization
+•Chatbots and customer support
+•Information search
+•Brainstorming & coding
+Understanding how they work should  help us use them well .
+
+--- SLIDE 6 ---
+Key Ideas behind modern NLP
+6LLMs
+•read enormous amounts of text
+•learn statistical patterns
+•use these patterns to predict the next token
+So:
+•They can sound very intelligent
+•But they are not reasoning , just pattern continuation
+•Fluent ≠ True
+
+--- SLIDE 7 ---
+Plan
+•How text becomes tokens
+•How tokens become vectors with meaning
+•How transformers  (with attention)  use context
+•How LLMs learns and generate text
+•Your friendly ARINT RAG (Notebook LM) /Python  RAG
+•How to use models critically & responsibly
+7
+
+--- SLIDE 8 ---
+2. From Text to Numbers: Tokenization and
+Embeddings
+8
+
+--- SLIDE 9 ---
+How do we represent text in a way that allows
+the model to work with it?
+•Discussion
+9
+
+--- SLIDE 10 ---
+How do we represent text in a way that allows
+the model to work with it?
+Computers cannot work with text directly — they only work with
+numbers.
+We transform text:
+•Tokenization → split text into small meaningful pieces
+•Embeddings → map numbers into a vector space where meaning is
+encoded. In this embedding space, similar words are closer to each
+other .
+•We also need  to find out the context  → Use attention to find out
+what are the relationships within the text.
+10
+
+--- SLIDE 11 ---
+Tokenization
+11
+
+--- SLIDE 12 ---
+Tokenization
+•Split text into subword  tokens
+•"learning" → ["learn ", "ing“]
+•“unbelievable ” → [" un", "believ ", "able "]
+•Each  token  gets an ID, but ID has no meanin g
+12
+
+--- SLIDE 13 ---
+Words asvectors
+13
+
+--- SLIDE 14 ---
+Embeddings –words asvectors with meaning
+14
+
+--- SLIDE 15 ---
+Embeddings –words asvectors with meaning
+15 https://projector.tensorflow.org/
+
+--- SLIDE 16 ---
+3. Understanding Context
+16
+
+--- SLIDE 17 ---
+The issue with long texts in NN.
+17
+
+--- SLIDE 18 ---
+The issues wtih long texts in (Recurrent ) NNs.
+As an RNN processes more steps, it struggles to
+retain earlier information .
+By the final step, information from earlier
+words like “what” and “time” is almost gone.
+This loss of long -term memory (and the
+vanishing gradient) is caused by how
+backpropagation works .
+Q: Can you think of a sentence where you need
+to remember something from the very
+beginning to understand the end?
+ 18
+
+--- SLIDE 19 ---
+Attention
+19
+
+--- SLIDE 20 ---
+Attention
+20
+
+--- SLIDE 21 ---
+Attention
+21
+
+--- SLIDE 22 ---
+Attention
+•Attention allows the model to assign higher "weights" to words that
+are more important for the current task .
+•Attention can create a direct link between tokens that are far apart in
+the input, which is crucial for understanding complex relationships in
+long texts
+22
+
+--- SLIDE 23 ---
+Questions
+23
+
+--- SLIDE 24 ---
+4. How LLMs Learn
+24
+
+--- SLIDE 25 ---
+Next token prediction
+•Training data :loads oftext
+•Each word in one training sample ofa network.
+•LLM predicts next word based on probability .
+•E.g. itshould learn , that ifwestart saying :
+«Once », then thenext work isprobably …
+25
+
+--- SLIDE 26 ---
+Pretraining
+•Most ofthetraining
+•Massive text –predict next token
+•Learns thestructure oflanguage
+•Does not know thetruth ,facts ,definitely nomath
+•Pretraining teaches themodel how tospeak
+26
+
+--- SLIDE 27 ---
+Next token prediction
+27
+Try:
+https ://alonsosilva -perplexity.hf.space/
+
+--- SLIDE 28 ---
+Next token prediction
+Q: Can a model “understand” something if it only predicts the next
+token ?
+Understanding vs. correlation
+28
+
+--- SLIDE 29 ---
+Sofar:
+•The model using thetechniques above would know thelanguage , but
+would respond well to
+„The capital ofFrance is“
+Not so much to:
+„What isthecapital ofFrance?“
+29
+
+--- SLIDE 30 ---
+Post -training ( Supervised fine-tuning)
+Teaches how torespond
+•Question –good answer pairs
+•Ifinput =question →answer
+•Ifinput = instruction →perform task
+The goals : LLM responds „Paris“ tothequestion : „What isthecapital of
+France“
+30
+
+--- SLIDE 31 ---
+Reinforcement Learning from Human
+Feedback (RLHF)
+Teaches how tobehave (how otbehelpful and polite )
+•Humans rate answer A orB
+•Model learns preferred answer patterns
+•Tone, safety ,clarity
+How can we ensure the model behaves in ways that align with human
+intentions and ethical standards ? (Alignment)
+31
+
+--- SLIDE 32 ---
+RLHF
+32
+
+--- SLIDE 33 ---
+5. Making LLMs Smarter
+33
+
+--- SLIDE 34 ---
+RAG -Retrieval -Augmented Generation
+34
+
+--- SLIDE 35 ---
+RAG
+RAG
+•to enhance LLM responses by  retrieving relevant information from an
+external knowledge base and using that information as context to
+generate a more accurate and up -to-date answer.
+•helps to ground the LLM's output in facts, reduce "hallucinations,"
+and allow it to access specialized or current information without
+retraining the model.
+Q: Are RAGs good with calculations? Do they know what should be a
+plot for a given Python code?
+35
+
+--- SLIDE 36 ---
+RAG -tutorial
+1.Notebook LM: https://notebooklm.google /
+Upload e.g. NNslides ,askquestions about thematerials ,solve thequiz,
+discuss themindmap .
+2.Python, tohave your own RAG. ( Using GEMINI API, seeinstructions :
+https://ai.google.dev/gemini -api/docs/quickstart )
+3. What areusecases forRAGs? ( current LLMs usethis anyway with the
+search results , but that‘s different that e.g. Notebook LM, becuse thesources
+arenot fixed )
+36
+
+--- SLIDE 37 ---
+6. LLMs That Acts
+37
+
+--- SLIDE 38 ---
+Tool calling (Function calling )
+38
+
+--- SLIDE 39 ---
+Tool calling
+The ability of a Large Language Model (LLM) to interact with external
+tools, like APIs, databases, or calculators, to fulfill a user's request .
+Q:
+•When would we want the model to call a calculator?
+•When should it not execute actions without checking?
+39
+
+--- SLIDE 40 ---
+Tool calling
+Should the model be allowed to run actions automatically?
+Or must the user confirm every action?
+Real -world stakes:
+•sending emails
+•transferring money
+•booking travel
+40
+
+--- SLIDE 41 ---
+Questions
+41
+
+--- SLIDE 42 ---
+Terminology
+•Token: A small unit of text the model works with (often a word piece, not a
+full word).
+•Tokenization: The process of splitting text into tokens so it can be
+converted into numbers.
+•Embedding:  A vector  that represents a token’s meaning . Words with
+similar meaning have similar embeddings  (they are close in vector space)
+•Attention : Mechanism to focus on the most relevant tokens when
+interpreting each token .
+•Transformer:  Model architecture built around self -attention (fast, scalable).
+42
+
+--- SLIDE 43 ---
+Terminology
+•Next -Token Prediction  – Core training objective: predict the next
+token in sequence.
+•Encoder : Part of a model that understands  input and produces a
+meaning representation (a bit like fancy, AI PCA).
+•Dual Encoder : Two encoders map inputs to vectors; similarity search
+decides which is most relevant (used in RAG/search ).
+•Context Window  – Maximum number of tokens the model can use at
+once (its “memory span ”).
+•Temperature  – Controls randomness in generation (low = precise,
+high = creative).
+43
+
+--- SLIDE 44 ---
+Dual encoder
+A dual encoder  is a model setup with two encoders :
+One encodes Query  (e.g., a question).
+One encodes Documents  (e.g., text passages, titles, product
+descriptions).
+Each side produces an embedding vector  in the same vector space .
+To find the best match, we compare vectors (usually with cosine
+similarity ).
+Goal:
+Find the document that means  something similar to  the query, not just
+shares words.
+44
+
+--- SLIDE 45 ---
+Dual encoders
+Dual encoders are used for retrieval , not generation.
+Strengths:
+•Fast search : embeddings stored in a vector database enable instant
+similarity lookup.
+•Scales well : works for millions of documents.
+•Good for RAG : retrieves relevant context before an LLM responds.
+•Order -free comparison : doesn’t rely on exact wording → semantic search.
+Examples:
+•Search engines (“Find me the best matching paragraph”)
+•Chat with your documents (RAG systems)
+•Matching problems (job
+  CV, user
+  item, question
+  FAQ)
+45
+
+--- SLIDE 46 ---
+Dual encoders
+Q: How is “find the paragraph most similar in meaning” different from
+keyword search ?
+46
+
+--- SLIDE 47 ---
+Attention
+47
+
+--- SLIDE 48 ---
+Attention
+48
+
+--- SLIDE 49 ---
+Attention
+•Take the current token’s Query (Q)
+•Compare it to every Key (K) in the sentence→ gives attention scores
+(relevance)
+•Convert scores to weights (via Softmax )
+•Use those weights to average the Values (V)→ produces a context -
+aware representation of the token
+49
+
+--- SLIDE 50 ---
+Attention example
+Sentence: “The cat sat on the mat because it was warm.”
+For the word “it”:
+•Q(it)  looks for who/what “it” refers to
+•K(mat)  has similarity → high score
+•K(cat)  less similarity → lower score
+•We get  a representation of “it” based on the context ( similar to  what
+“mat” would get).
+50
+
+--- SLIDE 51 ---
+Summary:
+https ://poloclub.github.io/transformer -explainer /
+51
+
+--- SLIDE 52 ---
+Quiz
+•https://forms.gle/ yqj8NDxRh43o6WwA6
+52
+
+--- SLIDE 53 ---
+Discussion : Critical Thinking & Responsible Use
+Hallucinations :
+•If a model sounds confident but is wrong, who is responsible — the
+user or the system?
+Bias & Representation:
+•Whose language, tone, and worldview are baked into the model ?
+What is your dream scenario and your worst case  scenario?
+Power & Dependency:
+•What skills are we outsourcing to AI, and what do we risk losing?
+53
+
+--- SLIDE 54 ---
+Nov. 19th. –short lecture + AI Industry event
+54
+
+===== END ARINT08.pdf =====
+
+
+===== WEEK 9 =====
+
+===== BEGIN ARINT09.pdf =====
+
+--- SLIDE 1 ---
+Autumn Semester 2025
+Zofia BaranczukIntroduction to artificial
+intelligence
+1Zoom + recording
+
+--- SLIDE 2 ---
+Week 09: Computer Vision
+2
+
+--- SLIDE 3 ---
+Learning goals
+•Describe  key architectures  in modern computer  vision :
+CNN , ViT, Swin  Transformer , DINO , CLIP , Diffusion Models , and NeRF .
+•Explain  how each  method  works , including  its core mechanism  and main
+applications .
+•Differentiate  core  vision  tasks :
+•Classification  (what  is it?)
+•Detection  (where  is it?)
+•Segmentation  (what  pixels  belong  to it?)
+•Generative AI  (create  new visual  content ).
+•Recognize  real-world  applications  of computer  vision  in industry ,
+robotics , healthcare , creative  media , and digital twins .
+3
+
+--- SLIDE 4 ---
+Motivation - Why  Vision?
+•Vision is a rich sensory signal humans rely on -we expect
+AI system to rely on it as well.
+•Applications:
+•Phone face  unlock , Airport e -gates, car parking  assist
+•Defect detection on conveyor belts
+•Healthcare  & Diagnostics : MRI/CT image  segmentation  and
+classification
+• self -driving  cars , Autonomous  Vision -based  Drones
+•Detect  heat  leakage  in buildings
+•Product concept design
+•Film visual development
+•Virtual environment creation
+
+--- SLIDE 5 ---
+1. Convolutional Neural Networks
+5
+
+--- SLIDE 6 ---
+Convolutional Neural Networks
+Designed for images
+Learn local patterns
+Use small filters that slide across the image
+Until Visual Transformers –state -of-the-art for image recognition.
+Still commonly used (more data -efficient)
+6
+
+--- SLIDE 7 ---
+Convolutional Neural Networks
+7
+ Source: https://mriquestions.com/deep -network -types.html#
+
+--- SLIDE 8 ---
+Convolution
+8
+
+--- SLIDE 9 ---
+Convolution
+Source: https://ujjwalkarn.me/ 2016 /08/11/intuitive -explanation -convnets/
+9
+
+--- SLIDE 10 ---
+10
+
+--- SLIDE 11 ---
+https://ujjwalkarn.me/2016/08/11/intuitive -explanation -convnets/
+11
+
+--- SLIDE 12 ---
+Pooling
+12
+
+--- SLIDE 13 ---
+Activation
+13
+
+--- SLIDE 14 ---
+CNN example
+14
+
+--- SLIDE 15 ---
+Python: 09_01CNN
+15
+
+--- SLIDE 16 ---
+Questions
+https://forms.gle/as 13iJ11QhCTTz 7U9
+16
+
+--- SLIDE 17 ---
+2. Vision transformers
+
+--- SLIDE 18 ---
+Motivation
+•CNNs capture local patterns well (edges, textures), but struggle
+with global context.
+•Solution?
+
+--- SLIDE 19 ---
+Motivation
+•CNNs capture local patterns well (edges, textures), but struggle
+with global context.
+•Solution:
+Use self -attention (like in LLMs) to directly connect any pixel/patch
+to any other.
+Vision Transformers look at the entire image context at once.
+
+--- SLIDE 20 ---
+Vision Transformers
+•Split an image into small patches. Treat these patches like tokens
+in a sentence.
+•Calculate linear embeddings from the patches
+•Keep the positional information.
+•The model uses self -attention to learn how each patch relates to
+every other patch in the image.
+→Capture global structure efficiently.
+•Train for supervised image classification
+
+--- SLIDE 21 ---
+Vision Transformers
+
+--- SLIDE 22 ---
+Vision Transformers. Positional  encoding
+
+--- SLIDE 23 ---
+Vision Transformers. Positional  encoding
+We add positional information so
+the model knows where each
+patch came from.
+With self -attention, the model
+learns how patches relate to each
+other.
+This allows ViTto recreate the
+spatial structure of the image.
+
+--- SLIDE 24 ---
+Vision Transformers. Positional  encoding
+Source: Krishna, Ghanta  & Supriya , Kundrapu  & Vardhan , Jai & Rao, K. Mallikharjuna . (2022 ). Vision
+Transformers and YoloV 5 based  Driver Drowsiness  Detection  Framework. 10.48550 /arXiv. 2209.01401 .
+
+--- SLIDE 25 ---
+How  ViT vs. ResNet  (like CNN) processes
+images
+Source: https://arxiv.org/abs/ 2103.14586
+
+--- SLIDE 26 ---
+Attention in ViT
+Source: Dosovitskiy , A., Beyer, L., Kolesnikov, A.,
+Weissenborn, D., Zhai , X., Unterthiner , T., ... & Houlsby , N.
+(2020 ).An image  is worth  16x16 words : Transformers for
+image  recognition  at scale .arXiv  preprint  arXiv: 2010.11929 .
+
+--- SLIDE 27 ---
+Swin  transformers
+Source: https://arxiv.org/abs/ 2103.14030Advantages of Swin:
+Uses local self -attention → much
+more efficient for large images
+Builds a hierarchical feature pyramid
+(like CNNs) → great for detection &
+segmentation
+Shifted windows allow information to
+flow across regions
+Works well even with smaller
+datasets
+Disadvantages of Swin:
+Architecture is more complex than
+standard ViT
+Global relationships are only
+captured indirectly (via window
+shifting)
+
+--- SLIDE 28 ---
+DINOv 3 (ViT based )
+Learn visual representations without labels by making
+different augmented views of the same image map to
+similar embeddings.
+Advantages:
+•Works without annotated datasets
+•Produces strong, generalizable features for many
+downstream tasks
+•Learns object -centric attention “for free” (emergent
+segmentation)
+Disadvantages:
+•More complex training procedure (momentum teacher,
+augmentations)
+•Requires large datasets and compute
+•Supervised ViTs can still outperform when many labels
+are available
+•Source:
+https://ai.meta.com/research/publications/dinov3/
+
+--- SLIDE 29 ---
+DINO v3 (ViT based )
+
+--- SLIDE 30 ---
+Vision Transformers
+•09_02vit_mnist_ tensorflow
+•Or: https://segment -anything.com / - see  how  the modern
+segmentation  tools  work
+
+--- SLIDE 31 ---
+Questions
+
+--- SLIDE 32 ---
+3. Contrastive  Language –Image Pre-Training
+(CLIP)
+
+--- SLIDE 34 ---
+Contrastive  Language –Image Pre-Training
+•Learn a shared embedding space for images and text using
+contrastive learning.
+•Images and their text descriptions are paired.
+•Model learns to bring matching pairs closer and push mismatched
+pairs apart. (Contrastive)
+•Works without task -specific supervision.
+
+--- SLIDE 35 ---
+Contrastive  learning
+
+--- SLIDE 36 ---
+Contrastive  learning
+•Contrastive Loss:
+•Matching (image, caption) pairs → high similarity.
+•Non -matching pairs → low similarity.
+
+--- SLIDE 37 ---
+Zero -Shot Classification
+•CLIP can classify images without explicit training for the task:
+•Convert labels to text prompts (e.g., 'a photo of a dog').
+•Encode both image and prompts.
+•Select the label whose embedding is closest to the image
+embedding.
+
+--- SLIDE 38 ---
+CLIP Applications
+•Zero -shot  classification
+•Image search  via text  (and vice -versa )
+•Multimodal retrieval
+•Vision -language  model  backbones  (e.g., diffusion  models )
+
+--- SLIDE 39 ---
+4. Diffusion Models
+Generative AI refers to models that create new content (images,
+text, audio, video) rather than just classify or detect.
+It learns the underlying patterns in data and then generates new
+examples that look like the training data.
+E.g.
+ChatGPT/… → text (mostly )
+DALL·E / Midjourney/… → images
+MusicGen /… → music
+Diffusion models  – used  as generative AI for images .
+
+--- SLIDE 40 ---
+Diffusion Models
+•generate  images  by reversing  noise .
+•Forward Process :
+Gradually  add  noise  to an image  until  it becomes  pure random  noise .
+•Reverse Process  (Generation):
+Train a model  to remove  noise  step -by-step  to reconstruct  a plausible
+image .
+•So, generation  = start  from  noise  → remove  noise  → get image .
+•Key Apps:
+Art generation · Image editing · Inpainting · Super -resolution · 3D texture
+synthesis
+
+--- SLIDE 41 ---
+Diffusion Models
+
+--- SLIDE 42 ---
+Diffusion Model
+•We tell the model what we want, e .g.
+•“A futuristic city with flying cars at sunset. ”
+•The text is turned into an embedding vector (via a language
+model such as CLIP).
+During denoising, the model constantly asks:
+•“Does this image look more like the text embedding? ”
+If not, it adjusts the noise removal direction.
+
+--- SLIDE 43 ---
+Generative AI example  models
+•https://deevid.ai/ ai-image -generator  (text  to image , text  to video ,
+image  to video ,…)
+•https://app.heygen.com/ home  (e.g to create  a digital Twin)
+•Python: 09_03_diffusion
+
+--- SLIDE 44 ---
+Neural Radiance Fields ( NeRF )
+
+--- SLIDE 45 ---
+Neural Radiance Fields
+•Goal:
+Reconstruct realistic 3D scenes from a set of 2D images .
+•A Neural  Network  learns  to represent  a 3D scene  as a continuous
+function :
+•(𝑥,𝑦 ,𝑧,𝑣𝑖𝑒𝑤  𝑑𝑖𝑟𝑒𝑐𝑡𝑖𝑜𝑛 )→(color, density)
+•Density  in NeRF  - how much light is absorbed or blocked at a
+point in 3D space .
+•By querying  this  function  along  rays , the model  can  render  new
+views  of the same scene , as if a camera  moved  through  it.
+
+--- SLIDE 46 ---
+Neural Radiance Fields
+•Input: multiple 2D photos of a scene (from different angles)
+•Each camera ray is sampled → 3D points along the ray
+•The network predicts density and color at each point
+•Integrate along rays → get pixel values
+•Train by comparing rendered and real images
+
+--- SLIDE 47 ---
+Neural Radiance Fields. Applications?
+
+--- SLIDE 48 ---
+Neural Radiance
+Fields. Applications?
+•3D scene  reconstruction  (AR/VR,
+gaming , robotics )
+•Virtual tourism  and digital twins
+•Film and visual  effects
+•Medical imaging  & microscopy
+
+--- SLIDE 49 ---
+Questions
+
+--- SLIDE 50 ---
+Evaluation
+•You should have received the link for the module evaluation.
+Please take a moment to fill in the evaluation questionnaire.
+•If you were designing the ARINT module yourself, what would be
+the five main things you would like to learn?
+https ://forms.gle/ XTAEakXfaYRduWq 99
+
+--- SLIDE 51 ---
+Homework
+•Non -Python: Interview about
+AI
+With  whom : a person  working
+with  (CV) AI.
+Deliverable : a video  up to 15
+minutes  (or a pdf file with
+questions  in bold )•Python: Kaggle  competition
+https://www.kaggle.com/comp
+etitions/ digit -recognizer
+Deliverable : your  Kaggle
+username  (so that  I can  find
+you  on the leaderboard ),
+Python code.
+Try different methods , see  how
+you  can  get the highest
+accuracy .
+
+--- SLIDE 52 ---
+Discussion
+•Who should be responsible for the misuse of AI -generated
+content ?
+•Who should beresponsible if AI makes mistakes ( e.g. not
+recognizing traffic sign s)
+•Should companies have to label AI -generated images ?
+•Can we distinguish between human and AI art without metadata?
+•What ethical rules should guide training AI on artists ’ work?
+•What are other important questions about CV AI (in particular, the
+generative AI)
+
+--- SLIDE 53 ---
+Attention
+53
+
+--- SLIDE 54 ---
+Attention
+54
+
+--- SLIDE 55 ---
+Attention
+•Take the current token ’s Query (Q)
+•Compare it to every Key (K) in the sentence → gives attention
+scores (relevance)
+•Convert scores to weights (via Softmax )
+•Use those weights to average the Values (V) → produces a context -
+aware representation of the token
+55
+
+--- SLIDE 56 ---
+Attention example
+Sentence: “The cat sat on the mat because itwas warm.”
+For the word “it” :
+•Q(it) looks for who/what “it” refers to
+•K(mat)has similarity → high score
+•K(cat)less similarity → lower score
+•We get a representation of “it” based on the context ( similar to
+what “mat” would get).
+56
+
+--- SLIDE 57 ---
+Summary:
+https://poloclub.github.io/transformer -explainer/
+57
+
+--- SLIDE 58 ---
+Nov. 19th. – short  lecture  + AI Industry event
+58
+
+===== END ARINT09.pdf =====
+
+
+===== WEEK 10 =====
+
+===== BEGIN ARINT10.pdf =====
+
+--- SLIDE 1 ---
+Autumn Semester 2025
+Zofia BaranczukIntroduction to artificial
+intelligence
+1Zoom + recording
+
+--- SLIDE 2 ---
+Week10: Advanced Machine Learning (RL,
+Generative)
+2
+
+--- SLIDE 3 ---
+Week10: Advanced Machine Learning (RL)
+(Generative –in week 09)
+3
+
+--- SLIDE 4 ---
+4
+
+--- SLIDE 5 ---
+Learning goals
+•Explain the basic components of RL(agent, environment, state,
+action, reward)
+•Understand why RL is different from supervised learning
+•Describe how agents learn from rewards
+•Distinguish Monte Carlo, TD, Q -learning, and DQN
+•Explain policy -based and actor –critic approaches
+•Recognize challenges of RL in real -world systems(sparse
+rewards, safety, exploration limits)
+•Explain with examples the importance of reward design
+5
+
+--- SLIDE 6 ---
+1. Motivation
+•We want systems that can learn by interacting , not just by
+looking at static labeled data.
+Example:
+https://www.youtube.com/watch?v=gn 4nRCC 9TwQ
+AI that has managed to learn how to walk, run, jump, and climb
+without any prior guidance.
+6
+
+--- SLIDE 7 ---
+Applications  of RL
+•Robotics: learning  to walk , grasp , pick, navigate , avoid  obstacles
+•Games & Simulation: GO, Chess, Atari games , Autonomous racing
+agents (Formula RL)
+•Recommendation  & Personalization : content  recommendation
+(e.g. Netflix)
+•NLP: RLHF (Reinforcement Learning from Human Feedback)
+7
+
+--- SLIDE 8 ---
+Reinforecemnt  learning
+8
+
+--- SLIDE 9 ---
+Reinforcement learning
+•Reinforcement learning models learn from an environment.
+•The environment has a set of rules.
+•A reinforcement learning model interacts with the environment
+through an agent.
+•The agent has a state in the environment, and the agent can
+perform actions that change the state of the agent in the
+environment .
+9
+
+--- SLIDE 10 ---
+RL vs. Supervised  learning
+•Reinforcement Learning
+•Input data is not fixed —it is
+generated through interaction.
+•Sparse / delayed rewards , not
+labels.
+•Sequential decision -making.
+•Goal: maximize long -term
+cumulative reward .
+•Model is trained and evaluated during
+interaction with the environment.
+•The environment can be unknown or
+partially observableSupervised Learning
+•Input data is labeled .
+•Dense feedback : every example
+has the correct answer.
+•Single -step or non -sequential
+decisions.
+•Goal: minimize prediction error
+(intermediate loss).
+•Model is trained offline , then
+tested.
+•The environment/data distribution
+is fixed and known .
+10
+
+--- SLIDE 11 ---
+RL vs. Supervised  learning
+11
+
+--- SLIDE 12 ---
+Key concepts  in RL
+●Agent : The learner and decision -maker.
+●Environment : The world the agent interacts with.
+●State : A specific situation the agent is in.
+●Action : A choice the agent makes in a given state.
+●Reward : Feedback (positive or negative) the agent receives after
+taking an action.
+12
+
+--- SLIDE 13 ---
+Scenario Agent Environment State Action Reward
+Chess
+Robot
+learning to
+walk
+Self -driving
+car
+Recommenda
+tion  system
+13
+
+--- SLIDE 14 ---
+Scenario Agent Environment State Action Reward
+ChessChess -playing
+program / RL
+agentChess board +
+opponent
+movesCurrent board
+position (pieces
++ whose turn)Choose a legal
+move+1 win, −1 loss,
+0 otherwise
+Robot learning
+to walkRobot controller
+/ policyPhysics
+simulator or
+real worldJoint angles ,
+velocities , body
+orientationApply torques /
+move jointsForward
+movement,
+balance,
+distance
+travelled
+Self -driving  car Driving policyRoad, traffic,
+sensorsCamera/LiDAR
+input, speed,
+lane positionSteering,
+braking,
+acceleratingSafety, staying
+in lane,
+progress
+Recommendati
+on system  Recommender
+agentUsers + content
+platformUser profile,
+past
+interactionsRecommend
+next item/videoUser
+engagement
+(click, watch
+time)
+14
+
+--- SLIDE 15 ---
+Value Learning
+15
+
+--- SLIDE 16 ---
+The Bellman  equation
+The value of a state is the reward you get now plus the reward you expect
+to get later if you continue acting well.
+16
+
+--- SLIDE 17 ---
+Monte Carlo vs. Temporal Difference  Learning
+17
+
+--- SLIDE 18 ---
+Monte Carlo: learning at the end of the
+episode
+We train a state -value function using Monte Carlo:
+•We initialize our value function so that it returns 0 value for
+each state
+•Our learning rate ( lr) is 0.1 and our discount rate is 1 (= no
+discount)
+•The mouse explores the environment and takes random
+actions
+•The mouse made more than 10 steps, so the episode ends .
+Source:https ://huggingface.co/learn/deep -rl-course/unit2/mc -vs-td18
+
+--- SLIDE 19 ---
+Monte Carlo: learning at the end of the
+episode
+V(S0​)=V(S0​)+lr∗[G0​—V(S0​)]𝑉𝑆0=0+0.1∗3–0𝑉𝑆0=0.3
+19
+
+--- SLIDE 20 ---
+Temporal Difference  Learning
+In Monte Carlo, updating  only  at the end of the episone . Not very
+efficient .
+•With TD Learning , we update the value  function  from  a step , and
+we replace  reward  ,which  we don’t know , with an estimated
+return  called  the TD target .
+20
+
+--- SLIDE 21 ---
+Value learning
+Goal: estimate  the value  of different state -action parts  in the
+environment .
+21
+
+--- SLIDE 22 ---
+Value learning
+Types  of value  learning  approaches :
+•Q-Learning
+•Deep Q -Network (DQN)
+22
+
+--- SLIDE 23 ---
+Q-learning
+23
+
+--- SLIDE 24 ---
+Q-learning
+•Initialize Q -table
+•Observe current state (s)
+•Choose action (a)
+•Perform action (a)
+•Get reward and next state (R, s′)
+•Update value function
+24
+
+--- SLIDE 25 ---
+Q-Learning
+•Q-learning learns a Q -function that stores values for every state –
+action pair (the Q -table)
+•Given a state and action, it returns the corresponding Q -value
+•After training, the Q -table becomes the optimal Q -function
+•With the optimal Q -function, we automatically get the optimal
+policy by choosing the action with the highest Q -value in each
+state.
+25
+
+--- SLIDE 26 ---
+Deep Q -Networks
+•Q-learning + a neural network
+•Instead of a Q-table , we use a neural network to approximate
+Q(s, a) = expected future reward for action ain state s.
+•This lets us handle large or complex state spaces .
+•Once the network learns Q(s, a), the agent chooses
+the action with the highest Q -value .
+•Key idea:
+Use a deep network to predict how good each action is.
+26
+
+--- SLIDE 27 ---
+The RL Learning Process
+The RL agent learns through a cycle of:
+●Exploration: Trying new actions to discover the environment.
+●Exploitation: Using known actions to maximize rewards.
+27
+
+--- SLIDE 28 ---
+Example  Atari game
+•https://www.youtube.com/watch?v=V1eYniJ0Rnk
+28
+
+--- SLIDE 29 ---
+Limitations  of Q-learning  and DQN
+•Works only  for discrete  actions
+→ Policy based  methods .
+29
+
+--- SLIDE 30 ---
+Policy based  methods
+•Instead  of learning  value  → directly  learn  the policy
+•Works with  continuous  actions
+•Learn  probabilities  of actions
+•The idea  isto parameterize  the policy . For instance , using  a
+neural  network𝜋𝜃 ,this  policy  will output  a probability  distribution
+over  actions  (stochastic  policy ).
+•We don’t need to implement an exploration/exploitation trade -
+off by hand . Since we output a probability distribution over
+actions, the agent explores the state space without always
+taking the same trajectory.
+30
+
+--- SLIDE 31 ---
+Actor – critic  methods
+•„Actor“ chooses  actions  based  on the policy , „critic“ evaluates
+the actions  using  the value  function .
+•More stable , more  efficient .
+31
+
+--- SLIDE 32 ---
+RL challenges
+In real world :
+•States are continuous , noisy , high -dimentional
+•You  cannot  explore  everything
+•Reward  is often  sparse  (we don‘t  get much  feedback )
+•Mistakes  can  be expensive or dangerous
+Hence : simulations
+Simulation → Real World. Possible issues ?
+32
+
+--- SLIDE 33 ---
+How  to define  rewards
+•A delivery  robot  rewarded  for speed ? Risks ?
+•A recommender  system  rewarded  for clicks ?
+•Other examples ?
+The agent  does  precisely  what  you  reward , not what  you  meant .
+33
+
+--- SLIDE 34 ---
+RL decisions
+•Autonomous  driving
+•Finance
+•Robotics around  humans
+34
+
+--- SLIDE 35 ---
+Quiz
+•https://forms.gle/ 46P8WvTBXqzBjr3k9
+35
+
+--- SLIDE 36 ---
+Homework
+•Applications  of AI
+https://www.mckinsey.com/capabilities/quantumblack/
+our-insights/the -executives -ai-playbook
+36
+
+--- SLIDE 37 ---
+•Explore how AI is used today in companies and in everyday personal life .
+•1. Applications of AI in companies
+•Identify 3–5 concrete examples where companies use AI for some of the following:
+•Improve efficiency
+•Reduce costs
+•You can use the overview below as an inspiration:
+https://www.mckinsey.com/capabilities/quantumblack/our -insights/the -executives -ai-playbook
+•2. Applications of AI in personal life
+•Based on your own experience and the chart on the slide:
+•Identify 3–5 personal use cases where AI helps you or could help you in some of the following:
+•Be more efficient
+•Learn faster
+•3. Reflection (short paragraph)
+•Write a short reflection on:
+•Where AI has the highest impact today
+•Where do you personally see the most significant opportunity for AI
+•What do you think AI should not be used for
+•What kind of tasks would we like to optimize that AI cannot do?
+37
+
+===== END ARINT10.pdf =====
+
+
+===== WEEK 11 =====
+
+===== BEGIN ARINT11.pdf =====
+
+--- SLIDE 1 ---
+Autumn Semester 2025
+Zofia BaranczukIntroduction to artificial
+intelligence
+1Zoom
+
+--- SLIDE 2 ---
+Week 11: Agents , Search and Optimization ,
+Reasoning  Under Uncertainty , Autonomous
+Systems
+2
+
+--- SLIDE 3 ---
+Learning goals
+•Describe what an AI agent is and name the main agent types.
+•Explain Agentic AI and give a real -world example.
+•Recognize where search & optimization are used in practice.
+•Explain why AI must deal with uncertainty.
+•Give intuitive examples of reasoning under uncertainty.
+•Describe how an autonomous system (e.g., warehouse robot)
+works at a high level
+3
+
+--- SLIDE 4 ---
+AI as an Agent
+4
+
+--- SLIDE 5 ---
+AI As an Agent
+AI = an agent that:
+•Perceives the environment
+•Reasons about what to do
+•Acts toward a goal
+To do that, it needs:
+•Search→ explore actions
+•Optimization → improve performance
+•Uncertainty → deal with incomplete info
+•Autonomy → act without human control
+5
+
+--- SLIDE 6 ---
+Simple reflex  Agents
+Example : if the temperature  is below  18, turn on the heating .
+Act only on the current sensor input.
+No memory . Only simple rules.
+6
+
+--- SLIDE 7 ---
+Model -Based  Agents
+Use memory + internal model of the world.
+They understand what happened before and keep a belief about
+the state .
+E.g. a vacuum cleaner
+7
+
+--- SLIDE 8 ---
+Goal -Based  Agents
+Have explicit goals →choose actions to reach a desired outcome.
+•Navigation systems (Google Maps planning a route)
+•Chess -playing agents
+8
+
+--- SLIDE 9 ---
+Utility -Based  Agents
+Choose the “best” action based on a utility or score.
+Not just reaching a goal, but reaching the best possible state .
+E.g.
+•Self -driving cars minimizing risk and time
+•Recommendation systems maximizing user satisfaction
+9
+
+--- SLIDE 10 ---
+Learning Agents
+Improve their performance over time through experience.
+Can include reinforcement learning, supervised, or unsupervised
+learning .
+E.g.:
+•AlphaGo
+•Adaptive robots
+•LLM-based  agents
+10
+
+--- SLIDE 11 ---
+Agentic AI
+AI systems that can autonomously plan, make decisions, and take
+actions toward achieving goals, using tools, memory, reasoning,
+and self -reflection
+11
+
+--- SLIDE 12 ---
+Agentic  AI Example
+“Book me a flight to Berlin this Friday, returning Sunday .”
+–what should happen? What steps should Agentic AI do?
+12
+
+--- SLIDE 13 ---
+Agentic  AI Example
+Possible plan:
+•Parse the constraints (dates, airports, budget).
+•Search in multiple flight APIs.
+•Compare prices and times.
+•Choose the best option based on the criteria.
+•Check availability.
+•Book the flight.
+•Save the confirmation.
+•Send an email to user.
+(Example: https://www.booked.ai /-not there yet, but almos t)
+13
+
+--- SLIDE 14 ---
+Agentic  AI Applications
+•Autonomous Scientific Discovery & Drug Development
+•Autonomous  Cybersecurity  Defense
+•Precision Agriculture
+•Smart  Energy  Management
+14
+
+--- SLIDE 15 ---
+Questions
+15
+
+--- SLIDE 16 ---
+Search & Optimization  Applications
+Logistics  & Transportation
+•Route planning
+•Optimal scheduling  for trains /buses
+Robotics & Autonomous  Systems
+•Warehouse Robots
+•Robotic  Arm  plannin g
+16
+
+--- SLIDE 17 ---
+Example : Timetable  planning
+Objective :
+Find a timetable and resource allocation that minimizes:
+•total delays
+•number of missed connections
+•congestion in key hubs
+•conflicts on single -track segments
+Constraints :
+•every train needs a path
+•every train needs a driver
+•platforms are limited
+•connections must be held where possible
+•safety buffers must be respected
+•disruptions happen (snow, passengers, technical issues)
+17
+
+--- SLIDE 18 ---
+Methods used
+Integer Linear Programming:
+•We have many things to arrange, and we try all combinations until
+we find the best one, but we do it smartly so it doesn ’t take forever.
+•You have 5 trains , 3 platforms , and 1 driver missing.
+You try to assign trains to platforms in a way that works without
+breaking any rule .
+18
+
+--- SLIDE 19 ---
+Methods used
+Heuristic Search:
+A shortcut that helps the computer guess what to try first .
+•Example:
+If there’s a delay in Bern, the system tries fixing the closest
+conflicts first , because that ’s usually the best idea.
+•You don’t try everything, you try smart things first.
+19
+
+--- SLIDE 20 ---
+Methods used
+Monte Carlo Simulation:
+Simulating  many  times  different scenarios  to check the outcomes .
+What if:
+•a train is late 2 minutes?
+•or 5 minutes?
+•or the snow is heavy?
+•or a driver gets sick?
+Simulates many times different situations to check if the timetable
+survives.
+20
+
+--- SLIDE 21 ---
+Methods used
+Graph Search:
+How  to find  the fastest
+way  Geneva → Lugano?
+21
+ Source: https ://medium.com/@dakota.lillie/coming -to-
+terms -with -graph -search -c489 a44e5581
+
+--- SLIDE 22 ---
+Optimization
+Example: start with trains unscheduled, the goal is a conflict -free
+timetable.
+We define a cost / reward / objective , like:
+•minimize travel time
+•minimize delays
+•maximize profits
+•minimize energy usage
+22
+
+--- SLIDE 23 ---
+Deterministic  vs. Stochastic  search
+23
+Source: https ://blog.dailydoseofds.com/p/grid -search -vs-random -search -vs-bayesian
+
+--- SLIDE 24 ---
+Speed vs. Quality
+24
+Source: https ://blog.dailydoseofds.com/p/grid -search -vs-random -search -vs-bayesian
+
+--- SLIDE 25 ---
+Search & Optimization
+AI searches for the best answer
+→How todeal with uncertainty? How does AI track the world over
+time
+25
+
+--- SLIDE 26 ---
+Reasoning  under  Uncertainty
+26
+
+--- SLIDE 27 ---
+The "Trolley Problem" in Self -Driving Cars
+•The Scenario: A self -driving car is driving at 50
+km/h in fog. Its LIDAR detects an object ahead.
+•The Uncertainty: The perception system
+outputs:
+•Object A: Plastic Bag (Probability: 85%)
+•Object B: Large Rock (Probability: 15%)
+What if we are driving along Urnersee ?And what ifin
+the Netherlands? (Bayes Theorem)
+•The Decision:
+•If it's a bag, braking hard causes a rear -end collision
+risk (Bad).
+•If it's a rock, hitting it destroys the car (Very Bad).
+27
+
+--- SLIDE 28 ---
+Reasoning  under  uncertainty
+AI must choose actions without knowing the world perfectly .
+•Sensors are noisy
+•Information is incomplete
+•Outcomes are uncertain
+•Actions have risks, not guarantees
+•Sometimes even the goals conflict
+(Ethical choices –should the car hit
+acat or atree.)
+Btw. Ethics lecture: https://www.youtube.com/watch?v=kBdfcR -8hEY
+28
+
+--- SLIDE 29 ---
+Example : Medical diagnoses  (Bayesian
+Networks)
+29
+
+--- SLIDE 30 ---
+Example : Medical diagnoses  (Bayesian
+Networks)
+30
+
+--- SLIDE 31 ---
+Scenari o
+A patient arrives with fever and fatigue.
+It might be: common cold, flu, COVID, pneumonia, allergy, malaria.
+Winter/spring
+After traveling to a malaria region? Commute by public transport or
+biking/driving/walking
+31
+
+--- SLIDE 32 ---
+Bayesian  Networks
+•Main idea : conditional  independence . To skip  some  connections
+in the network.
+32
+
+--- SLIDE 33 ---
+Conditional independence. Example
+X: The height of a child
+Y: The # of words that the child knows
+Q1: Are Xand Yindependent?
+Q2: For which Z,Xand 𝑌are conditionally independent given 𝑍?
+33
+
+--- SLIDE 34 ---
+Conditional independence. Example
+X: The height of a child
+Y: The # of words that the child knows
+Q1: Are Xand Yindependent?
+No. A 90cm child will typically know fewer words than
+a 150 cm one.
+Q2: For which Z,Xand 𝑌are conditionally independent given 𝑍?
+𝑍:The age of a child.
+34
+
+--- SLIDE 35 ---
+Bayes search theory
+35
+USS Scorpion (SSN 589) in 1960 . (US Navy photo) , source:
+https://www.wearethemighty.com/mighty -history/what -happened -to-the-uss-scorpion/Belief Updates: What I Thought Before +
+New Evidence = Updated Belief
+
+--- SLIDE 36 ---
+Autonomous  systems
+36
+
+--- SLIDE 37 ---
+Example : Self -Driving  Warehouse Robot
+A warehouse uses autonomous robots
+to move shelves, packages, and pallets.
+Robots must navigate fast and safely
+around:
+•humans
+•other robots
+•obstacles
+•temporary changes (dropped items,
+blocked paths)
+The world is dynamic and uncertain .
+37
+
+--- SLIDE 38 ---
+Example : Self -Driving  Warehouse Robot
+1. Perceives the environment
+•Sensors:
+•cameras
+•LiDAR (Light Detection and Ranging)
+•radar
+•depth sensors
+•wheel encoders
+The robot constructs a belief about its surroundings.
+38
+
+--- SLIDE 39 ---
+Example : Self -Driving  Warehouse Robot
+2. Localizes itself & maps the warehouse
+•Uses SLAM (Simultaneous Localization and Mapping ) (the same
+idea as in an automatic vacuum cleaner):
+•Where am I?
+•Where are the obstacles?
+•What changed since the map was created?
+39
+
+--- SLIDE 40 ---
+Example : Self -Driving  Warehouse Robot
+•3. Plans a path
+•The robot computes a path that:
+•avoids collisions
+•is short
+•respects traffic rules
+•adapts to dynamic changes
+40
+
+--- SLIDE 41 ---
+Example : Self -Driving  Warehouse Robot
+Communicates with the fleet
+•Robots coordinate:
+•who takes which job
+•who uses which aisle
+•who yields at intersections
+Collectively they behave like a multi -agent autonomous system .
+41
+
+--- SLIDE 42 ---
+Explainable  AI
+•Heatmaps ≠ true reasoning
+•Explanations can be misleading
+•Local explanations don ’t show global logic
+•Hard to explain huge models (LLMs) fully
+•But still extremely useful
+Python: 11_embeddings, 11_resnet
+42
+
+--- SLIDE 43 ---
+The Future of AI (main  areas  we work  on)
+•Agentic  AI (multi -step  tasks , using  tools  and APIs)
+•Embodied  AI (Robots + Language Models ) (Understanding natural
+language  + perception , Learning new  tasks  quickly )
+•AI with  Memory & Personalization
+•Safer & More Explainable  AI (Transparent decision -making )
+43
+
+--- SLIDE 44 ---
+The future  of AI
+•ANI (Narrow AI): One  task  only
+Today’s  AI. Powerful, but still narrow  AI.
+•AGI (General AI): Flexible, broad  intelligence
+•ASI ( Superintelligence ): Beyond  human capabilities
+44
+
+--- SLIDE 45 ---
+Chanllenges
+•Misalignment  (wrong  goals )
+•Overconfidence in agentic actions
+•Privacy & security
+•…
+45
+
+--- SLIDE 46 ---
+Quiz
+•https://forms.gle/ A6WWrEDhg 65FDCiQ 6
+If you  are quicker  than  others , see  if some
+tools  might  be useful  for you :
+https://www.synthesia.io/post/ai -
+tools# the-best -ai-automation -tools
+46
+
+--- SLIDE 47 ---
+Homework
+1. An AI agent you currently use
+Choose one AI system you actually interact with (e.g., Spotify, Google Maps, a robot vacuum, ChatGPT, Airbnb recommendations, SBB app ). Answer briefly:
+•What does the agent do for you?
+•What decisions does it make?
+•What works well and what is annoying?
+2. An AI agent you wish existed
+Invent an agent that could realistically exist in the next years
+Examples:
+•an automatic “appointment organizer ”
+•a “personal finance optimizer ”
+•a “home admin agent ” (renews subscriptions, reminders, paperwork)
+•a “student assistant ” (manages deadlines, readings, summaries )
+•a “life logistics ” agent managing admin, health, finances, projects
+Describe:
+•What would this agent do for you?
+•What tasks should it automate?
+•What information would it need?
+47
+
+--- SLIDE 48 ---
+Homework  cont .
+3. Risks, failures, and uncertainty
+Choose one the agents you described and answer:
+•What could go wrong?
+•What uncertainty could the agent misunderstand?
+•What dangerous or annoying failure modes might happen?
+•How could designers reduce those risks?
+48
+
+--- SLIDE 49 ---
+From  last week
+49
+
+--- SLIDE 50 ---
+Limitations  of Q-learning  and DQN
+•Works only  for discrete  actions
+→ Policy based  methods .
+50
+
+--- SLIDE 51 ---
+Policy based  methods
+•Instead  of learning  value  → directly  learn  the policy
+•Works with  continuous  actions
+•Learn  probabilities  of actions
+•The idea  isto parameterize  the policy . For instance , using  a
+neural  network𝜋𝜃 ,this  policy  will output  a probability  distribution
+over  actions  (stochastic  policy ).
+•We don’t need to implement an exploration/exploitation trade -
+off by hand . Since we output a probability distribution over
+actions, the agent explores the state space without always
+taking the same trajectory.
+51
+
+--- SLIDE 52 ---
+Actor – critic  methods
+•„Actor“ chooses  actions  based  on the policy , „critic“ evaluates
+the actions  using  the value  function .
+•More stable , more  efficient .
+52
+
+--- SLIDE 53 ---
+RL challenges
+In real world :
+•States are continuous , noisy , high -dimentional
+•You  cannot  explore  everything
+•Reward  is often  sparse  (we don‘t get much  feedback )
+•Mistakes  can  be expensive or dangerous
+Hence : simulations
+Simulation → Real World. Possible issues ?
+53
+
+--- SLIDE 54 ---
+How  to define  rewards
+•A delivery  robot  rewarded  for speed ? Risks ?
+•A recommender  system  rewarded  for clicks ?
+•Other examples ?
+The agent  does  precisely  what  you  reward , not what  you  meant .
+54
+
+--- SLIDE 55 ---
+RL decisions
+•Autonomous  driving
+•Finance
+•Robotics around  humans
+55
+
+--- SLIDE 56 ---
+Quiz
+•https://forms.gle/46P8WvTBXqzBjr3k9
+56
+
+===== END ARINT11.pdf =====
